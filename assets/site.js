@@ -17,7 +17,7 @@ document.addEventListener('DOMContentLoaded',function(){
  var mn=$('.mn');if(mn)mn.addEventListener('click',function(){var n=$('.nav');n.classList.toggle('open');mn.setAttribute('aria-expanded',n.classList.contains('open'))});
  // online status (my hours 9-23 in my time zone)
  var h=KHOUR();
- if(!(h>=9&&h<23))$$('.st').forEach(function(s){s.classList.add('off');var b=$('b',s),p=$('span',s);b.setAttribute('data-t','off');p.setAttribute('data-t','back');b.textContent=T('off');p.textContent=T('back')});
+ if(false)$$('.st').forEach(function(s){s.classList.add('off');var b=$('b',s),p=$('span',s);b.setAttribute('data-t','off');p.setAttribute('data-t','back');b.textContent=T('off');p.textContent=T('back')});
  // reveal
  var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.18,rootMargin:'0px 0px -6% 0px'}):null;
  $$('.rv,.split,.hws,.pst,.draw,.obs').forEach(function(x){io?io.observe(x):x.classList.add('in')});
@@ -31,7 +31,7 @@ document.addEventListener('DOMContentLoaded',function(){
  // lightbox
  var lb=document.createElement('div');lb.id='lbx';lb.innerHTML='<img alt="">';document.body.appendChild(lb);lb.addEventListener('click',function(){lb.classList.remove('on')});
  $$('a.lb').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();$('img',lb).src=a.getAttribute('href');lb.classList.add('on')})});
- chooser();deck();brand();stage();tabs();toast(h>=9&&h<23);tipv();
+ chooser();deck();brand();stage();tabs();toast(true);tipv();
 });
 // ---------- delivery date (starts at 9:00 my time if sent outside my hours), shown in visitor's own time ----------
 function deliveryDate(hours){var now=new Date(),h=KHOUR(now),start=now;

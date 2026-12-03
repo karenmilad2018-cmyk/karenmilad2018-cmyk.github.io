@@ -570,3 +570,18 @@ footer{background:var(--dk);color:#9AA0A9;padding:56px 0 30px;font-size:14.5px;b
 .gp-bar small{flex-basis:100%;font-weight:500;opacity:.75;font-size:12.5px}
 @media (max-width:1460px){.nav a{padding:8px 9px;font-size:14.5px}.nav{gap:2px}}
 @media (max-width:1460px){html[lang=de] .nav a{padding:8px 7px;font-size:14px}}
+/* mobile polish */
+.bdg span span{display:inline;padding:0;border:0;background:none;border-radius:0;font:inherit;color:inherit}
+@media(max-width:900px){
+.ts{display:none!important}
+.bdg{display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%;max-width:420px;margin-inline:auto}
+.bdg>span{justify-content:center;text-align:center;line-height:1.3;min-height:40px;padding:8px 10px}
+.sf em{display:none}.sf{gap:2px}
+footer{padding-bottom:calc(110px + env(safe-area-inset-bottom,0px))}
+.stw{gap:6px}
+}
+@media(max-width:380px){.bdg{grid-template-columns:1fr}}
+@media(max-width:700px){.gp-bar{padding:10px 12px;font-size:13px}.gp-bar small{font-size:11.5px}.gp-bar select{max-width:60vw}}
+.fg>div{min-width:0}footer a{overflow-wrap:anywhere;hyphens:auto}
+@media(max-width:900px){.pain .pl{flex-wrap:wrap;row-gap:2px}.gart{overflow-wrap:break-word;hyphens:auto}}
+@media(max-width:700px){.btn{white-space:normal;text-align:center;max-width:100%}.gcta .btn{width:100%;justify-content:center}}
