@@ -176,7 +176,7 @@ function init(){var C=window.D&&window.D.CU,q=$('#cuQ');if(!C||!q)return;
  q.min=C.q1;q.max=mx;q.step=st;q.value=C.q1;
  function base(n){var t=C.tq,i;if(n<=t[0][0])return t[0][1];for(i=1;i<t.length;i++)if(n<=t[i][0])return t[i-1][1]+(n-t[i-1][0])*(t[i][1]-t[i-1][1])/(t[i][0]-t[i-1][0]);var l=t[t.length-1];return l[1]+(n-l[0])*l[1]/l[0]}
  function price(){var n=+q.value,p=base(n);$$('.cx input').forEach(function(c){if(c.checked)p+=C.xp[c.getAttribute('data-x')]||0});return Math.round(p*1.1/5)*5}
- function upd(){var n=+q.value,p=price();$('#cuQv').textContent=window.QN(n,C.u);$('#cuPv').textContent=p.toLocaleString('en-US');
+ function upd(){var n=+q.value,p=price();$('#cuQv').textContent=window.QN(n,C.u);$('#cuPv').textContent='$'+p.toLocaleString('en-US');
   var xs=$$('.cx input').filter(function(c){return c.checked}).map(function(c){return T('ex_'+c.getAttribute('data-x'))});
   $('#cuTx').value=T('cuR')+': '+T('sn_'+C.k)+'\n'+T('cuQ')+': '+window.QN(n,C.u)+(xs.length?'\n'+T('cuX')+': '+xs.join(', '):'')+'\n'+T('cuP')+': $'+p.toLocaleString('en-US')}
  q.addEventListener('input',upd);$$('.cx input').forEach(function(c){c.addEventListener('change',upd)});
