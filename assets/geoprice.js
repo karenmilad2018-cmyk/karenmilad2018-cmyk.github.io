@@ -10,10 +10,10 @@
   // UAE / KSA: local company profile from AED 1,800 / SAR 1,840 (Labeeb, 2026); 0.9 x ~490 / 200 = 2.2
   // UK: local freelancers from GBP 100/hour (Design Cloud UK, 2026) -> a 12-slide deck is GBP 500+; 1.8 stays well below
   // AU: local deck bids AUD 750-1,200, agencies AUD 2,000+ (Freelancer AU, Vidico 2026) -> 0.9 x ~480 USD / 250 = 1.8
-  // CA: Canadian deck designers from USD 149-350 up to 2,000+ (Contra, Dribbble 2026) -> 1.4
-  // Nordics: 10-15 slides by local freelancers DKK 2,500-5,000 (Handyhand DK) -> 0.9 x ~390 USD / 250 = 1.4
+  // CA: Canadian deck designers from USD 149-350 up to 2,000+ (Contra, Dribbble 2026) -> 1.3
+  // Nordics: 10-15 slides by local freelancers DKK 2,500-5,000 (Handyhand DK) -> 0.9 x ~363 USD / 250 = 1.3
   // Southern EU, NZ, CH, IE: no solid local data found yet (estimate)
-  var T1=1.8, GCC=2.2, SEU=1.4, MID=1.4;
+  var T1=1.8, GCC=2.2, SEU=1.4, MID=1.3;
   var MK={
     US:[T1,'USD'],GB:[T1,'GBP'],IE:[T1,'EUR'],DE:[T1,'EUR'],FR:[T1,'EUR'],NL:[T1,'EUR'],BE:[T1,'EUR'],AT:[T1,'EUR'],LU:[T1,'EUR'],FI:[MID,'EUR'],
     DK:[MID,'DKK'],SE:[MID,'SEK'],NO:[MID,'NOK'],CH:[T1,'CHF'],CA:[MID,'CAD'],AU:[T1,'AUD'],NZ:[T1,'NZD'],
