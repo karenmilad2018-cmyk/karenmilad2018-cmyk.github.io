@@ -8,12 +8,15 @@
   // [factor, currency]. Factor 1 = global USD price.
   // US / EU core: local freelance pitch deck from about $500 (Maverick Frame, 2026 market ranges); 0.9 x 500 / 250 = 1.8
   // UAE / KSA: local company profile from AED 1,800 / SAR 1,840 (Labeeb, 2026); 0.9 x ~490 / 200 = 2.2
-  // UK, CA, AU, NZ, CH, Nordics, IE: same tier as US (assumption, to be checked)
-  // Southern EU: lower price level (assumption)
-  var T1=1.8, GCC=2.2, SEU=1.4;
+  // UK: local freelancers from GBP 100/hour (Design Cloud UK, 2026) -> a 12-slide deck is GBP 500+; 1.8 stays well below
+  // AU: local deck bids AUD 750-1,200, agencies AUD 2,000+ (Freelancer AU, Vidico 2026) -> 0.9 x ~480 USD / 250 = 1.8
+  // CA: Canadian deck designers from USD 149-350 up to 2,000+ (Contra, Dribbble 2026) -> 1.4
+  // Nordics: 10-15 slides by local freelancers DKK 2,500-5,000 (Handyhand DK) -> 0.9 x ~390 USD / 250 = 1.4
+  // Southern EU, NZ, CH, IE: no solid local data found yet (estimate)
+  var T1=1.8, GCC=2.2, SEU=1.4, MID=1.4;
   var MK={
-    US:[T1,'USD'],GB:[T1,'GBP'],IE:[T1,'EUR'],DE:[T1,'EUR'],FR:[T1,'EUR'],NL:[T1,'EUR'],BE:[T1,'EUR'],AT:[T1,'EUR'],LU:[T1,'EUR'],FI:[T1,'EUR'],
-    DK:[T1,'DKK'],SE:[T1,'SEK'],NO:[T1,'NOK'],CH:[T1,'CHF'],CA:[T1,'CAD'],AU:[T1,'AUD'],NZ:[T1,'NZD'],
+    US:[T1,'USD'],GB:[T1,'GBP'],IE:[T1,'EUR'],DE:[T1,'EUR'],FR:[T1,'EUR'],NL:[T1,'EUR'],BE:[T1,'EUR'],AT:[T1,'EUR'],LU:[T1,'EUR'],FI:[MID,'EUR'],
+    DK:[MID,'DKK'],SE:[MID,'SEK'],NO:[MID,'NOK'],CH:[T1,'CHF'],CA:[MID,'CAD'],AU:[T1,'AUD'],NZ:[T1,'NZD'],
     IT:[SEU,'EUR'],ES:[SEU,'EUR'],PT:[SEU,'EUR'],GR:[SEU,'EUR'],CY:[SEU,'EUR'],MT:[SEU,'EUR'],
     AE:[GCC,'AED'],SA:[GCC,'SAR'],QA:[GCC,'QAR'],KW:[GCC,'KWD'],BH:[GCC,'BHD'],OM:[GCC,'OMR']
   };
