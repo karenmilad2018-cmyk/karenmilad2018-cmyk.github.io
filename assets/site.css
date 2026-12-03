@@ -20,7 +20,7 @@ h1,h2,h3{margin:0;letter-spacing:-.025em;line-height:1.06}html[dir=rtl] h1,html[
 #hd{position:sticky;top:0;z-index:90;background:rgba(20,33,61,.78);backdrop-filter:saturate(1.4) blur(16px);-webkit-backdrop-filter:saturate(1.4) blur(16px);border-bottom:1px solid var(--lnd);color:#fff}
 #hd .w{display:flex;align-items:center;gap:22px;height:62px}
 .logo{display:flex;align-items:center;gap:9px;font-weight:800;font-size:20px;text-decoration:none;color:#fff}.logo img{width:34px;height:34px;border-radius:8px}.logo i{font-style:normal;color:var(--gd)}
-.nav{display:flex;gap:4px;margin-inline-start:12px}.nav a{text-decoration:none;font-weight:700;font-size:15px;color:#C9CDD3;padding:8px 13px;border-radius:999px;transition:color .2s,background .2s}.nav a:hover,.nav a.on{color:#fff;background:rgba(255,255,255,.08)}
+.nav{display:flex;gap:4px;margin-inline-start:12px}.nav a{text-decoration:none;font-weight:700;font-size:15px;color:#C9CDD3;padding:8px 13px;border-radius:999px;white-space:nowrap;transition:color .2s,background .2s}.nav a:hover,.nav a.on{color:#fff;background:rgba(255,255,255,.08)}
 .hr{margin-inline-start:auto;display:flex;align-items:center;gap:10px}
 .lg{font:inherit;font-weight:700;font-size:14px;background:transparent;color:#fff;border:1px solid var(--lnd);border-radius:999px;padding:7px 10px}.lg option{color:#000}
 .hb{padding:10px 18px;font-size:14.5px}
@@ -560,3 +560,4 @@ footer{background:var(--dk);color:#9AA0A9;padding:56px 0 30px;font-size:14.5px;b
 
 .lw{font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;font-size:23px;letter-spacing:.04em;line-height:1;white-space:nowrap}.lw em{font-style:normal;font-weight:600;color:var(--gd);margin-inline-start:6px}
 @media(max-width:560px){.lw{font-size:17px;letter-spacing:.02em}.lw em{display:none}#hd .w{gap:10px}}
+@media (max-width:1180px){.nav{display:none}.mn{display:block}.nav.open{display:flex;position:absolute;top:62px;left:0;right:0;flex-direction:column;background:var(--dk);padding:10px 16px 18px;margin:0;border-bottom:1px solid var(--lnd)}}
