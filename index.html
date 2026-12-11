@@ -2,183 +2,235 @@
 <html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Karen Milad · Arabic & English presentations for companies</title>
-<meta name="claude:search" content="One-page portfolio website for a freelance presentation designer offering Arabic and English company decks, master slide templates and fillable PDF forms. Dark keynote-style sections with large type, real photos, before-and-after Arabic slides, sample gallery tabs, service prices, client reviews and a contact form that sends via WhatsApp or email.">
-<meta name="description" content="Pitch decks, company presentations, master templates and fillable PDF forms in Arabic and English. Delivered in 48 hours.">
-<meta property="og:title" content="Karen Milad · Arabic & English presentations for companies"><meta property="og:description" content="Pitch decks, company presentations, master templates and fillable PDF forms in Arabic and English. Delivered in 48 hours.">
-<meta property="og:image" content="https://karenmilad.com/img/work/ba_2.jpg">
+<title>Karen Milad · Pitch decks & presentations that win the room</title>
+<meta name="description" content="Investor pitch decks, company profiles and master templates for startups and companies. Designed in PowerPoint with Keynote-level motion. First draft in 48 hours.">
+<meta property="og:title" content="Karen Milad · Pitch decks & presentations that win the room"><meta property="og:description" content="Investor pitch decks, company profiles and master templates for startups and companies. Designed in PowerPoint with Keynote-level motion. First draft in 48 hours."><meta property="og:image" content="https://karenmilad.com/img/deck/inv_en_01.jpg">
 <link rel="alternate" hreflang="en" href="https://karenmilad.com/"><link rel="alternate" hreflang="ar" href="https://karenmilad.com/ar/">
-<link rel="icon" href="img/logo.svg">
+<link rel="icon" href="img/mark-dark.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;700&family=Cairo:wght@700;800&display=swap">
 <style>
-@font-face{font-family:Inter;font-weight:400;font-display:swap;src:url(fonts/Inter-Regular.woff2) format('woff2')}
-@font-face{font-family:Inter;font-weight:700;font-display:swap;src:url(fonts/Inter-Bold.woff2) format('woff2')}
-@font-face{font-family:Inter;font-weight:800;font-display:swap;src:url(fonts/Inter-ExtraBold.woff2) format('woff2')}
-@font-face{font-family:Cairo;font-weight:400;font-display:swap;src:url(fonts/Cairo-400.woff2) format('woff2')}
-@font-face{font-family:Cairo;font-weight:700;font-display:swap;src:url(fonts/Cairo-700.woff2) format('woff2')}
-@font-face{font-family:Cairo;font-weight:800;font-display:swap;src:url(fonts/Cairo-800.woff2) format('woff2')}
-:root{--ink:#0B0D12;--paper:#F5F3EE;--mute:#8A8F98;--acc:#D9734E;--line:rgba(255,255,255,.12)}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:'Inter',system-ui,sans-serif;background:var(--ink);color:#fff;-webkit-font-smoothing:antialiased;line-height:1.5}
-a{color:inherit;text-decoration:none}
-.wrap{max-width:1200px;margin:0 auto;padding:0 28px}
-header{position:fixed;inset:0 0 auto 0;z-index:10;transition:background .3s}
-header.solid{background:rgba(11,13,18,.88);backdrop-filter:blur(12px)}
-.bar{display:flex;align-items:center;justify-content:space-between;height:72px}
-.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px}
-.brand svg{width:30px;height:30px}
-nav{display:flex;gap:28px;align-items:center;font-size:15px}
-nav a{opacity:.8} nav a:hover{opacity:1}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:99px;font-weight:700;font-size:15px;transition:transform .15s}
-.btn:hover{transform:translateY(-1px)}
-.b1{background:#fff;color:var(--ink)} .b2{border:1px solid rgba(255,255,255,.35)}
-.bacc{background:var(--acc);color:#fff}
-.hero{min-height:100vh;position:relative;display:flex;align-items:flex-end;padding-bottom:12vh;overflow:hidden}
-.hero .bg{position:absolute;inset:0;background:url(img/presenter2.jpg) center/cover;transform:scale(1.05);animation:zoom 18s ease-out forwards}
-.hero:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,13,18,.92) 0%,rgba(11,13,18,.6) 55%,rgba(11,13,18,.25) 100%),linear-gradient(180deg,transparent 60%,rgba(11,13,18,.95) 100%)}
-@keyframes zoom{to{transform:scale(1)}}
-.hero .wrap{position:relative;z-index:1;width:100%}
-h1{font-size:clamp(44px,7.4vw,104px);line-height:1;letter-spacing:-.035em;font-weight:800;max-width:14ch}
-.sub{font-size:clamp(18px,1.6vw,22px);opacity:.85;max-width:44ch;margin:26px 0 34px}
-.cta{display:flex;gap:12px;flex-wrap:wrap}
-.proof{display:flex;gap:26px;flex-wrap:wrap;margin-top:44px;font-size:14px;opacity:.8}
-.proof span:before{content:'';display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--acc);margin-inline-end:9px;vertical-align:middle}
-section{padding:140px 0}
-.k{font-size:13px;font-weight:700;letter-spacing:.16em;color:var(--acc);margin-bottom:16px}
-h2{font-size:clamp(34px,5vw,64px);line-height:1.04;letter-spacing:-.03em;font-weight:800;max-width:18ch}
-.lead{font-size:20px;opacity:.75;max-width:52ch;margin-top:20px}
-.light{background:var(--paper);color:var(--ink)}
-.ba img{width:100%;border-radius:18px;margin-top:60px;display:block}
-.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:40px 0 28px}
-.tab{font:inherit;font-size:15px;font-weight:700;padding:10px 18px;border-radius:99px;border:1px solid rgba(0,0,0,.15);background:none;cursor:pointer;color:var(--ink)}
-.tab.on{background:var(--ink);color:#fff;border-color:var(--ink)}
-.grid{display:none;grid-template-columns:repeat(2,1fr);gap:22px}
-.grid.on{display:grid}
-.grid.forms{grid-template-columns:repeat(3,1fr)}
-.ways{grid-template-columns:1fr}
-.shot img{width:100%;display:block;border-radius:12px;box-shadow:0 24px 50px -24px rgba(0,0,0,.35);transition:transform .3s}
-.shot:hover img{transform:scale(1.015)}
-.note{font-size:13px;opacity:.6;margin-top:26px}
-.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:60px}
-.card{border:1px solid var(--line);border-radius:20px;padding:34px;background:rgba(255,255,255,.03)}
-.num{font-size:13px;font-weight:700;color:var(--acc)}
-.card h3{font-size:26px;line-height:1.2;margin:14px 0 10px}
-.card p{opacity:.72;font-size:16px}
-.price{margin-top:24px;font-weight:800;font-size:20px}
-.how{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;list-style:none;margin-top:56px;counter-reset:s}
-.how li{counter-increment:s;border-top:2px solid rgba(255,255,255,.2);padding-top:18px}
-.how li:before{content:counter(s,decimal-leading-zero);font-size:13px;font-weight:700;color:var(--acc)}
-.how b{display:block;font-size:20px;margin:8px 0 4px} .how span{opacity:.7}
-.photo{min-height:80vh;background:url(img/diverse_team.jpg) center/cover;position:relative;display:flex;align-items:flex-end}
-.photo:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(11,13,18,.9))}
-.photo .wrap{position:relative;z-index:1;padding-bottom:70px;width:100%}
-.revs{columns:3;column-gap:20px;margin-top:56px}
-.rev{break-inside:avoid;background:#fff;border-radius:18px;padding:26px;margin-bottom:20px;box-shadow:0 10px 30px rgba(0,0,0,.05)}
-.stars{color:var(--acc);letter-spacing:2px;font-size:14px}
-.rev blockquote{font-size:17px;margin:12px 0 14px;text-align:left}
-.rev figcaption{font-size:13px;opacity:.65;text-align:left}
-.more{margin-top:22px;font-weight:700} .more a{text-decoration:underline;text-underline-offset:4px}
-.about{display:grid;grid-template-columns:1.1fr 1fr;gap:70px;align-items:center}
-.about img{width:100%;border-radius:20px;display:block}
-.about ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:30px}
-.about li{border:1px solid var(--line);border-radius:12px;padding:14px 16px;font-weight:700;font-size:15px}
-.contact{display:grid;grid-template-columns:1fr 1fr;gap:60px;margin-top:56px}
-form{display:grid;gap:14px}
-label{font-size:13px;opacity:.7;display:grid;gap:6px}
-input,textarea{font:inherit;font-size:16px;color:#fff;background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:12px;padding:14px 16px;outline:none}
-input:focus,textarea:focus{border-color:var(--acc)}
-textarea{min-height:110px;resize:vertical}
-.fbtn{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
-.fbtn button{font:inherit;cursor:pointer;border:0}
-.ways{display:grid;gap:12px}
-.way{display:flex;gap:16px;align-items:center;border:1px solid var(--line);border-radius:16px;padding:18px 20px;transition:background .2s}
-.way:hover{background:rgba(255,255,255,.05)}
-.way b{display:block;font-size:17px} .way small{opacity:.65;font-size:14px}
-.ic{width:44px;height:44px;border-radius:12px;background:rgba(255,255,255,.08);display:grid;place-items:center;flex:none}
-.ic svg{width:22px;height:22px}
-.time{margin-top:18px;font-size:14px;opacity:.7}
-footer{border-top:1px solid var(--line);padding:30px 0;font-size:14px;opacity:.7}
-footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-.fab{position:fixed;bottom:22px;right:22px;z-index:20;width:58px;height:58px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.35)}
-.fab svg{width:30px;height:30px}
-.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}
-.reveal.in{opacity:1;transform:none}
-@media(max-width:900px){nav a{display:none} .cards,.contact,.about{grid-template-columns:1fr} .how{grid-template-columns:1fr 1fr} .revs{columns:1} .grid,.grid.forms{grid-template-columns:1fr} section{padding:96px 0}}
+@font-face{font-family:Inter;font-weight:400;font-display:swap;src:local('Inter'),url(fonts/Inter-Regular.woff2) format('woff2')}
+@font-face{font-family:Inter;font-weight:700;font-display:swap;src:local('Inter Bold'),url(fonts/Inter-Bold.woff2) format('woff2')}
+:root{--ink:#0C0D10;--ink2:#14161B;--paper:#F4F2EE;--acc:#FF5A1F;--sub:rgba(255,255,255,.68);--line:rgba(255,255,255,.12);--hf:'Plus Jakarta Sans','Inter',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:'Inter',system-ui,sans-serif;font-size:17px;line-height:1.6;background:var(--ink);color:#fff;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none} img{max-width:100%}
+.wrap{width:min(1240px,100% - 48px);margin-inline:auto}
+h1,h2,h3,.hf{font-family:var(--hf);font-weight:800;letter-spacing:-.035em}
+h1{font-size:clamp(42px,5.6vw,84px);line-height:1.02}
+h2{font-size:clamp(32px,3.8vw,56px);line-height:1.06;max-width:20ch}
+h3{font-size:clamp(20px,1.6vw,24px);line-height:1.25;letter-spacing:-.015em}
+.k{font-size:14px;font-weight:600;color:var(--acc);margin-bottom:14px}
+.lead{font-size:clamp(17px,1.4vw,20px);color:var(--sub);max-width:56ch;margin-top:18px}
+section{padding:clamp(80px,10vw,140px) 0}
+.light{background:var(--paper);color:var(--ink)} .light .lead{color:#555a63}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border-radius:99px;font-weight:600;font-size:16px;transition:transform .15s,background .2s;border:0;cursor:pointer;font-family:inherit}
+.btn:hover{transform:translateY(-2px)} .b1{background:#fff;color:var(--ink)} .b2{border:1px solid rgba(255,255,255,.3);color:#fff;background:none} .bacc{background:var(--acc);color:#fff}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
+<style>
+header{position:fixed;inset:0 0 auto;z-index:20;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+header.solid{background:rgba(12,13,16,.85);backdrop-filter:blur(14px);border-color:var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:76px;gap:20px}
+.brand{display:flex;align-items:center;gap:12px} .mk{width:46px;height:auto;flex:none}
+.bn{font-family:var(--hf);font-weight:800;font-size:19px;line-height:1.1;letter-spacing:-.02em} .bs{display:block;font-family:Inter,sans-serif;font-size:10.5px;font-weight:500;letter-spacing:.2em;opacity:.6}
+nav{display:flex;gap:26px;align-items:center;font-size:15px} nav a:not(.btn){opacity:.78} nav a:not(.btn):hover{opacity:1}
+nav .btn{min-height:42px;padding:0 18px;font-size:15px}
+@media(max-width:960px){nav a:not(.btn):not(.lang){display:none}}
+@media(max-width:600px){.bs{display:none} .mk{width:38px} .bn{font-size:17px} nav{gap:14px} nav .btn{white-space:nowrap;padding:0 14px;font-size:14px}}
+</style>
 <header id="hd"><div class="wrap bar">
- <a class="brand" href="#top"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256"><rect width="256" height="256" rx="48" fill="#14213D"/><polygon points="62,67 86,91 86,117 62,103" fill="#C8A24A"/><polygon points="168,118 192,142 192,177 168,153" fill="#C8A24A"/><polygon points="62,67 168,67 192,91 86,91" fill="#FFFFFF"/><polygon points="62,118 168,118 168,142 86,142" fill="#FFFFFF"/><polygon points="62,169 168,169 192,193 86,193" fill="#FFFFFF"/></svg>
-<span>Karen Milad</span></a>
- <nav><a href="#work">Work</a><a href="#services">Services</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a><a href="ar/" lang="ar">عربي</a><a class="btn b1" href="#contact">Get a quote</a></nav>
+ <a class="brand" href="#top" aria-label="Karen Milad"><svg class="mk" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 112 96"><rect x="36" y="6" width="68" height="52" rx="10" fill="#FF5A1F" transform="rotate(9 70 32)"/><rect x="8" y="26" width="76" height="56" rx="10" fill="#FFFFFF"/><path d="M25 40v28M25 55l14-15M30 50l11 18" stroke="#0C0D10" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M51 68V42l8.5 13L68 42v26" stroke="#0C0D10" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg><span class="bn">Karen Milad<span class="bs">PRESENTATION DESIGN</span></span></a>
+ <nav><a href="#work">Work</a><a href="#score">Deck score</a><a href="#services">Services</a><a href="#reviews">Reviews</a><a class="lang" href="ar/">عربي</a><a class="btn b1" href="#contact">Get a quote</a></nav>
 </div></header>
 
 <main id="top">
-<section class="hero"><div class="bg"></div><div class="wrap">
- <h1 class="reveal">Arabic & English presentations for companies.</h1>
- <p class="sub reveal">Pitch decks, company presentations and branded forms. Designed in PowerPoint. First draft in 48 hours.</p>
- <div class="cta reveal"><a class="btn b1" href="#contact">Get a quote</a><a class="btn b2" href="#work">See my work</a></div>
- <div class="proof reveal"><span>5.0 ★ on every review</span><span>15 reviews on Freelancer</span><span>Clients in 9 countries</span></div>
+<style>
+.hero{padding:clamp(120px,14vw,170px) 0 clamp(60px,8vw,110px);position:relative;overflow:hidden;background:radial-gradient(900px 500px at 85% 30%,rgba(255,90,31,.16),transparent 60%),var(--ink)}
+.hgrid{display:grid;grid-template-columns:1.02fr 1.18fr;gap:clamp(32px,4vw,64px);align-items:center}
+.eye{font-size:14px;color:var(--sub);margin-bottom:22px;display:flex;align-items:center;gap:10px} .eye:before{content:'';width:8px;height:8px;border-radius:50%;background:#2BD576;box-shadow:0 0 0 4px rgba(43,213,118,.18)}
+.sub{font-size:clamp(17px,1.35vw,20px);color:var(--sub);max-width:44ch;margin:24px 0 32px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.proof{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:38px;font-size:14px;color:var(--sub)}
+.proof span{display:flex;align-items:center;gap:8px} .proof span:before{content:'';width:5px;height:5px;border-radius:50%;background:var(--acc)}
+.screen{position:relative;border-radius:18px;padding:10px;background:linear-gradient(160deg,#2a2d35,#121318);box-shadow:0 50px 100px -30px rgba(0,0,0,.8),0 0 0 1px rgba(255,255,255,.08) inset;transform:perspective(1600px) rotateY(-6deg) rotateX(2deg)}
+.stage{position:relative;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:#000}
+.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.04);transition:opacity .9s ease,transform 3.2s ease}
+.stage img.on{opacity:1;transform:scale(1)}
+.prog{position:absolute;inset:auto 0 0;height:3px;background:rgba(255,255,255,.12)} .prog i{display:block;height:100%;width:0;background:var(--acc)}
+.tag{position:absolute;left:-14px;bottom:-18px;background:#fff;color:var(--ink);border-radius:14px;padding:10px 14px;font-size:13px;font-weight:600;box-shadow:0 20px 40px -10px rgba(0,0,0,.5);display:flex;gap:8px;align-items:center} .tag b{color:var(--acc)}
+@media(max-width:960px){.hgrid{grid-template-columns:1fr} .screen{transform:none} .tag{left:10px}}
+</style>
+<section class="hero"><div class="wrap hgrid">
+ <div>
+  <p class="eye">Presentation designer · PowerPoint · Keynote · Google Slides</p>
+  <h1>Pitch decks that get the meeting.</h1>
+  <p class="sub">Investor decks, company profiles and slide templates for startups and growing companies. Clear story, sharp design, smooth motion. First draft in 48 hours.</p>
+  <div class="cta"><a class="btn bacc" href="#contact">Get a quote</a><a class="btn b2" href="#work">See the work</a></div>
+  <div class="proof"><span>5.0 ★ across all reviews</span><span>Clients in the US, UK, Europe, Australia and the Gulf</span><span>NDA on request</span></div>
+ </div>
+ <div class="screen" aria-label="Pitch deck sample playing"><div class="stage" id="stage"><img src="img/deck/inv_en_01.jpg" alt="" class=on><img src="img/deck/inv_en_02.jpg" alt=""><img src="img/deck/inv_en_03.jpg" alt=""><img src="img/deck/inv_en_04.jpg" alt=""><img src="img/deck/inv_en_05.jpg" alt=""><img src="img/deck/inv_en_06.jpg" alt=""><img src="img/deck/inv_en_07.jpg" alt=""><img src="img/deck/inv_en_08.jpg" alt=""><img src="img/deck/inv_en_09.jpg" alt=""><img src="img/deck/inv_en_10.jpg" alt=""><img src="img/deck/inv_en_11.jpg" alt=""><img src="img/deck/inv_en_12.jpg" alt=""><div class="prog"><i id="pg"></i></div></div><div class="tag"><b>●</b> Live sample · Qareeb seed deck</div></div>
 </div></section>
 
-<section class="ba"><div class="wrap">
- <div class="k reveal">ENGLISH → ARABIC</div><h2 class="reveal">Your English deck, in perfect Arabic.</h2><p class="lead reveal">Right-to-left layout, Arabic fonts and numbers, charts rebuilt. Same brand. Not a copy-paste translation.</p>
- <img class="reveal" src="img/work/ba_2.jpg" alt="English slide and the same slide rebuilt in Arabic">
+<style>
+.feat{display:grid;grid-template-columns:1fr 2.1fr;gap:clamp(28px,4vw,60px);align-items:start}
+.ftags{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px} .ftags span{font-size:13px;font-weight:600;padding:7px 12px;border-radius:99px;background:rgba(0,0,0,.06)}
+.big{border-radius:14px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(0,0,0,.35);aspect-ratio:16/9;background:#ddd} .big img{width:100%;height:100%;object-fit:cover;display:block}
+.ths{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-top:10px}
+.th{border:0;padding:0;border-radius:6px;overflow:hidden;cursor:pointer;opacity:.55;outline-offset:2px;background:none} .th.on{opacity:1;box-shadow:0 0 0 2px var(--acc)} .th img{display:block;width:100%}
+@media(max-width:960px){.feat{grid-template-columns:1fr}}
+</style>
+<section class="light" id="featured"><div class="wrap feat">
+ <div><div class="k">Featured</div><h2>Investor pitch deck</h2><p class="lead">12 slides, from problem to the ask. Real photos, editable charts, Morph motion between slides.</p><div class="ftags"><span>Seed round</span><span>PowerPoint</span><span>Morph transitions</span><span>English + Arabic</span></div></div>
+ <div><div class="big"><img id="bigimg" src="img/deck/inv_en_01.jpg" alt="Investor pitch deck"></div><div class="ths" id="ths"><button class="th on" data-i="0" aria-label="Slide 1"><img src="img/deck/inv_en_01.jpg" alt="" loading="lazy"></button><button class="th" data-i="1" aria-label="Slide 2"><img src="img/deck/inv_en_02.jpg" alt="" loading="lazy"></button><button class="th" data-i="2" aria-label="Slide 3"><img src="img/deck/inv_en_03.jpg" alt="" loading="lazy"></button><button class="th" data-i="3" aria-label="Slide 4"><img src="img/deck/inv_en_04.jpg" alt="" loading="lazy"></button><button class="th" data-i="4" aria-label="Slide 5"><img src="img/deck/inv_en_05.jpg" alt="" loading="lazy"></button><button class="th" data-i="5" aria-label="Slide 6"><img src="img/deck/inv_en_06.jpg" alt="" loading="lazy"></button><button class="th" data-i="6" aria-label="Slide 7"><img src="img/deck/inv_en_07.jpg" alt="" loading="lazy"></button><button class="th" data-i="7" aria-label="Slide 8"><img src="img/deck/inv_en_08.jpg" alt="" loading="lazy"></button><button class="th" data-i="8" aria-label="Slide 9"><img src="img/deck/inv_en_09.jpg" alt="" loading="lazy"></button><button class="th" data-i="9" aria-label="Slide 10"><img src="img/deck/inv_en_10.jpg" alt="" loading="lazy"></button><button class="th" data-i="10" aria-label="Slide 11"><img src="img/deck/inv_en_11.jpg" alt="" loading="lazy"></button><button class="th" data-i="11" aria-label="Slide 12"><img src="img/deck/inv_en_12.jpg" alt="" loading="lazy"></button></div></div>
 </div></section>
 
-<section class="light" id="work"><div class="wrap">
- <div class="k reveal">WORK</div><h2 class="reveal">Recent samples</h2>
- <div class="tabs"><button class="tab on" data-i="0">Company profiles</button><button class="tab" data-i="1">Pitch decks</button><button class="tab" data-i="2">Master templates</button><button class="tab" data-i="3">Fillable forms</button><button class="tab" data-i="4">Infographics</button></div><div class="grid on" data-i="0"><a class="shot" href="img/work/prof_cover_en.jpg" target="_blank"><img src="img/work/prof_cover_en.jpg" alt="Company profiles sample"></a><a class="shot" href="img/work/prof_stat_en.jpg" target="_blank"><img src="img/work/prof_stat_en.jpg" alt="Company profiles sample"></a><a class="shot" href="img/work/prof_case_en.jpg" target="_blank"><img src="img/work/prof_case_en.jpg" alt="Company profiles sample"></a><a class="shot" href="img/work/prof_sectors_en.jpg" target="_blank"><img src="img/work/prof_sectors_en.jpg" alt="Company profiles sample"></a></div><div class="grid" data-i="1"><a class="shot" href="img/work/inv_cover_en.jpg" target="_blank"><img src="img/work/inv_cover_en.jpg" alt="Pitch decks sample"></a><a class="shot" href="img/work/inv_product_en.jpg" target="_blank"><img src="img/work/inv_product_en.jpg" alt="Pitch decks sample"></a><a class="shot" href="img/work/inv_traction_ar.jpg" target="_blank"><img src="img/work/inv_traction_ar.jpg" alt="Pitch decks sample"></a><a class="shot" href="img/work/inv_team_en.jpg" target="_blank"><img src="img/work/inv_team_en.jpg" alt="Pitch decks sample"></a></div><div class="grid" data-i="2"><a class="shot" href="img/work/tpl_cover_en.jpg" target="_blank"><img src="img/work/tpl_cover_en.jpg" alt="Master templates sample"></a><a class="shot" href="img/work/tpl_chart_en.jpg" target="_blank"><img src="img/work/tpl_chart_en.jpg" alt="Master templates sample"></a><a class="shot" href="img/work/tpl_quote_en.jpg" target="_blank"><img src="img/work/tpl_quote_en.jpg" alt="Master templates sample"></a><a class="shot" href="img/work/tpl_team_ar.jpg" target="_blank"><img src="img/work/tpl_team_ar.jpg" alt="Master templates sample"></a></div><div class="grid forms" data-i="3"><a class="shot" href="img/work/form_invoice.jpg" target="_blank"><img src="img/work/form_invoice.jpg" alt="Fillable forms sample"></a><a class="shot" href="img/work/form_leave.jpg" target="_blank"><img src="img/work/form_leave.jpg" alt="Fillable forms sample"></a><a class="shot" href="img/work/form_brief_ar.jpg" target="_blank"><img src="img/work/form_brief_ar.jpg" alt="Fillable forms sample"></a></div><div class="grid" data-i="4"><a class="shot" href="img/work/info_13_D_en.jpg" target="_blank"><img src="img/work/info_13_D_en.jpg" alt="Infographics sample"></a><a class="shot" href="img/work/info_15_L_en.jpg" target="_blank"><img src="img/work/info_15_L_en.jpg" alt="Infographics sample"></a><a class="shot" href="img/work/info_05_L_ar.jpg" target="_blank"><img src="img/work/info_05_L_ar.jpg" alt="Infographics sample"></a><a class="shot" href="img/work/info_09_D_en.jpg" target="_blank"><img src="img/work/info_09_D_en.jpg" alt="Infographics sample"></a></div>
- <p class="note">Samples only. Company names, people and figures are fictional. Client files are never shown.</p>
+<style>
+.score{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(28px,4vw,60px);margin-top:44px}
+.qs{display:grid;gap:10px}
+.q{display:flex;gap:14px;align-items:flex-start;padding:15px 18px;border:1px solid var(--line);border-radius:14px;cursor:pointer;font-size:16px;transition:background .2s,border-color .2s}
+.q:hover{background:rgba(255,255,255,.04)} .q input{position:absolute;opacity:0}
+.cb{width:24px;height:24px;border-radius:7px;border:2px solid rgba(255,255,255,.35);flex:none;margin-top:1px;display:grid;place-items:center;transition:.2s}
+.q input:checked+.cb{background:var(--acc);border-color:var(--acc)} .q input:checked+.cb:after{content:'';width:10px;height:6px;border:solid #fff;border-width:0 0 2.5px 2.5px;transform:rotate(-45deg) translate(1px,-1px)}
+.q input:checked~span:last-child{color:#fff} .q span:last-child{color:var(--sub)}
+.q input:focus-visible+.cb{outline:3px solid var(--acc);outline-offset:2px}
+.res{position:sticky;top:100px;align-self:start;border-radius:22px;padding:34px;background:var(--ink2);border:1px solid var(--line);text-align:center}
+.ring{width:190px;height:190px;margin:0 auto 18px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--acc) calc(var(--p)*1%),rgba(255,255,255,.08) 0);transition:--p .6s}
+.ring div{width:154px;height:154px;border-radius:50%;background:var(--ink2);display:grid;place-content:center}
+.ring b{font-family:var(--hf);font-size:60px;line-height:1} .ring small{color:var(--sub);font-size:14px}
+.verdict{font-family:var(--hf);font-weight:800;font-size:24px;margin-bottom:6px} .res p{color:var(--sub);font-size:15px;margin-bottom:22px}
+@media(max-width:960px){.score{grid-template-columns:1fr} .res{position:static}}
+</style>
+<section id="score"><div class="wrap">
+ <div class="k">Free tool</div><h2>Score your pitch deck in 60 seconds.</h2><p class="lead">Tick what your deck already has. See what investors will notice first.</p>
+ <div class="score"><div class="qs"><label class="q"><input type="checkbox"><span class="cb"></span><span>Your first slide says what you do in one line</span></label><label class="q"><input type="checkbox"><span class="cb"></span><span>The problem has a number, not just words</span></label><label class="q"><input type="checkbox"><span class="cb"></span><span>You show the product (screens or photos)</span></label><label class="q"><input type="checkbox"><span class="cb"></span><span>Market size is split into TAM, SAM and SOM</span></label><label class="q"><input type="checkbox"><span class="cb"></span><span>Traction is a chart, not a paragraph</span></label><label class="q"><input type="checkbox"><span class="cb"></span><span>You say how you make money</span></label><label class="q"><input type="checkbox"><span class="cb"></span><span>Competitors are on one clear slide</span></label><label class="q"><input type="checkbox"><span class="cb"></span><span>Team slide has photos and one line of proof each</span></label><label class="q"><input type="checkbox"><span class="cb"></span><span>The ask: amount, use of funds, runway</span></label><label class="q"><input type="checkbox"><span class="cb"></span><span>12 to 15 slides, one idea per slide</span></label></div>
+  <div class="res"><div class="ring" id="ring" style="--p:0"><div><b id="sc">0</b><small>out of 10</small></div></div><div class="verdict" id="vd">Needs work</div><p id="tip"></p><a class="btn bacc" id="scbtn" href="#" target="_blank" rel="noopener">Fix my deck</a></div>
+ </div>
 </div></section>
 
+<style>
+.tabs{display:flex;gap:8px;overflow-x:auto;margin:36px 0 26px;padding-bottom:4px;scrollbar-width:none}
+.tab{flex:none;font:inherit;font-size:15px;font-weight:600;min-height:44px;padding:0 18px;border-radius:99px;border:1px solid rgba(0,0,0,.14);background:none;cursor:pointer;color:var(--ink)}
+.tab.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.grid{display:none;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px} .grid.on{display:grid} .grid.forms{grid-template-columns:repeat(3,minmax(0,1fr))}
+.shot img{width:100%;display:block;border-radius:12px;box-shadow:0 24px 50px -26px rgba(0,0,0,.4);transition:transform .35s} .shot:hover img{transform:translateY(-4px)}
+.note{font-size:13px;opacity:.6;margin-top:22px}
+@media(max-width:700px){.grid,.grid.forms{grid-template-columns:1fr}}
+</style>
+<section class="light" id="work" style="padding-top:20px"><div class="wrap">
+ <div class="k">Work</div><h2>Recent samples</h2>
+ <div class="tabs" role="tablist"><button class="tab on" data-i="0">Pitch decks</button><button class="tab" data-i="1">Company profiles</button><button class="tab" data-i="2">Master templates</button><button class="tab" data-i="3">Fillable forms</button><button class="tab" data-i="4">Infographics</button></div><div class="grid on" data-i="0"><a class="shot" href="img/work/inv_cover_en.jpg" target="_blank"><img src="img/work/inv_cover_en.jpg" alt="Pitch decks" loading="lazy"></a><a class="shot" href="img/work/inv_product_en.jpg" target="_blank"><img src="img/work/inv_product_en.jpg" alt="Pitch decks" loading="lazy"></a><a class="shot" href="img/work/inv_team_en.jpg" target="_blank"><img src="img/work/inv_team_en.jpg" alt="Pitch decks" loading="lazy"></a><a class="shot" href="img/work/inv_traction_en.jpg" target="_blank"><img src="img/work/inv_traction_en.jpg" alt="Pitch decks" loading="lazy"></a></div><div class="grid" data-i="1"><a class="shot" href="img/work/prof_cover_en.jpg" target="_blank"><img src="img/work/prof_cover_en.jpg" alt="Company profiles" loading="lazy"></a><a class="shot" href="img/work/prof_stat_en.jpg" target="_blank"><img src="img/work/prof_stat_en.jpg" alt="Company profiles" loading="lazy"></a><a class="shot" href="img/work/prof_case_en.jpg" target="_blank"><img src="img/work/prof_case_en.jpg" alt="Company profiles" loading="lazy"></a><a class="shot" href="img/work/prof_sectors_en.jpg" target="_blank"><img src="img/work/prof_sectors_en.jpg" alt="Company profiles" loading="lazy"></a></div><div class="grid" data-i="2"><a class="shot" href="img/work/tpl_cover_en.jpg" target="_blank"><img src="img/work/tpl_cover_en.jpg" alt="Master templates" loading="lazy"></a><a class="shot" href="img/work/tpl_chart_en.jpg" target="_blank"><img src="img/work/tpl_chart_en.jpg" alt="Master templates" loading="lazy"></a><a class="shot" href="img/work/tpl_quote_en.jpg" target="_blank"><img src="img/work/tpl_quote_en.jpg" alt="Master templates" loading="lazy"></a><a class="shot" href="img/work/tpl_team_ar.jpg" target="_blank"><img src="img/work/tpl_team_ar.jpg" alt="Master templates" loading="lazy"></a></div><div class="grid forms" data-i="3"><a class="shot" href="img/work/form_invoice.jpg" target="_blank"><img src="img/work/form_invoice.jpg" alt="Fillable forms" loading="lazy"></a><a class="shot" href="img/work/form_leave.jpg" target="_blank"><img src="img/work/form_leave.jpg" alt="Fillable forms" loading="lazy"></a><a class="shot" href="img/work/form_brief_ar.jpg" target="_blank"><img src="img/work/form_brief_ar.jpg" alt="Fillable forms" loading="lazy"></a></div><div class="grid" data-i="4"><a class="shot" href="img/work/info_13_D_en.jpg" target="_blank"><img src="img/work/info_13_D_en.jpg" alt="Infographics" loading="lazy"></a><a class="shot" href="img/work/info_15_L_en.jpg" target="_blank"><img src="img/work/info_15_L_en.jpg" alt="Infographics" loading="lazy"></a><a class="shot" href="img/work/info_09_D_en.jpg" target="_blank"><img src="img/work/info_09_D_en.jpg" alt="Infographics" loading="lazy"></a><a class="shot" href="img/work/info_05_L_ar.jpg" target="_blank"><img src="img/work/info_05_L_ar.jpg" alt="Infographics" loading="lazy"></a></div>
+ <p class="note">Samples. Company names, people and figures are fictional. Client files are never shown.</p>
+</div></section>
+
+<style>
+.arx{display:grid;grid-template-columns:1fr 1.5fr;gap:clamp(28px,4vw,60px);align-items:center} .arx img{width:100%;border-radius:16px;display:block}
+@media(max-width:960px){.arx{grid-template-columns:1fr}}
+</style>
+<section style="padding-bottom:40px"><div class="wrap arx">
+ <div><div class="k">Also in Arabic</div><h2 style="font-size:clamp(28px,3vw,42px)">Expanding to the Gulf? Get the same deck in Arabic.</h2><p class="lead">Right-to-left layout, Arabic type and numbers, charts rebuilt. Not a copy-paste translation.</p></div>
+ <img src="img/work/ba_2.jpg" alt="English slide rebuilt in Arabic" loading="lazy">
+</div></section>
+
+<style>
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:48px}
+.card{border:1px solid var(--line);border-radius:20px;padding:28px;background:rgba(255,255,255,.025);display:flex;flex-direction:column;gap:10px}
+.card p{color:var(--sub);font-size:15.5px;flex:1} .price{font-family:var(--hf);font-weight:800;font-size:22px;margin-top:10px}
+.how{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;list-style:none;margin-top:44px;counter-reset:s}
+.how li{counter-increment:s;border-top:2px solid rgba(255,255,255,.18);padding-top:18px} .how li:before{content:counter(s,decimal-leading-zero);font-size:13px;font-weight:700;color:var(--acc)}
+.how b{display:block;font-size:18px;margin:6px 0 2px} .how span{color:var(--sub);font-size:15px}
+@media(max-width:1080px){.cards,.how{grid-template-columns:repeat(2,minmax(0,1fr))}} @media(max-width:600px){.cards,.how{grid-template-columns:1fr}}
+</style>
 <section id="services"><div class="wrap">
- <div class="k reveal">SERVICES</div><h2 class="reveal">Four things, done properly.</h2>
- <div class="cards"><div class="card"><div class="num">01</div><h3>Company & investor presentations</h3><p>Company profiles, pitch decks, board and sales decks, with smooth Morph motion. English, Arabic or both.</p><div class="price">from $25 / slide</div></div><div class="card"><div class="num">02</div><h3>Arabic version of your English deck</h3><p>Your deck rebuilt right-to-left, with Arabic text, fonts and charts.</p><div class="price">from $12 / slide</div></div><div class="card"><div class="num">03</div><h3>Master slide templates</h3><p>Your brand built into PowerPoint, so every slide your team makes looks right.</p><div class="price">from $400</div></div><div class="card"><div class="num">04</div><h3>Fillable PDF forms</h3><p>Invoices, request and HR forms that people fill on screen. Totals add up by themselves.</p><div class="price">from $40 / form</div></div></div>
- <p class="note">Fixed price agreed before we start. 2 rounds of changes included. Rush (under 48 h) +30%.</p>
- <div class="k" style="margin-top:110px">HOW IT WORKS</div>
- <ol class="how"><li><b>Send your file</b><span>Or a few lines about what you need.</span></li><li><b>Get a fixed quote</b><span>Price and delivery date, in writing, within hours.</span></li><li><b>See a draft in 48 h</b><span>Watermarked preview. Ask for changes.</span></li><li><b>Approve and pay</b><span>Then you get the editable PPTX, DOCX or PDF.</span></li></ol>
+ <div class="k">Services</div><h2>What I design</h2>
+ <div class="cards"><div class="card"><h3>Investor pitch decks</h3><p>12 to 20 slides that tell your story in five minutes.</p><div class="price">from $450</div></div><div class="card"><h3>Company profiles & sales decks</h3><p>Show what you do and prove it, with real photos and numbers.</p><div class="price">from $25 / slide</div></div><div class="card"><h3>Master slide templates</h3><p>Your brand inside PowerPoint, so every slide your team makes looks right.</p><div class="price">from $400</div></div><div class="card"><h3>Fillable PDF forms</h3><p>Invoices, intake and HR forms people fill on screen. Totals add up by themselves.</p><div class="price">from $40 / form</div></div></div><p class="note">Arabic version of any deck from $12 / slide. Fixed price agreed before we start. 2 rounds of changes. Rush (under 48 h) +30%.</p>
+ <div class="k" style="margin-top:90px">How it works</div><ol class="how"><li><b>Send your deck or notes</b><span>A draft, a Word file or a few lines.</span></li><li><b>Fixed quote within hours</b><span>Price and date in writing.</span></li><li><b>Draft in 48 hours</b><span>Watermarked preview. Ask for changes.</span></li><li><b>Approve, then pay</b><span>Editable PPTX, Keynote or PDF.</span></li></ol>
 </div></section>
 
-<div class="photo"><div class="wrap"><h2 class="reveal" style="max-width:20ch">Decks for teams in Riyadh, Dubai, London and beyond.</h2></div></div>
-
-<section class="light" id="reviews" style="padding-top:90px"><div class="wrap">
- <div class="k">REVIEWS</div>
- <div class="revs"><figure class="rev"><div class="stars">★★★★★</div><blockquote dir="ltr">“Outstanding experience. The work exceeded expectations, and communication was excellent. She understood the requirements quickly and delivered high-quality results in a timely manner.”</blockquote><figcaption dir="ltr"><b>Pharmacy client</b> · Saudi Arabia · Freelancer · Bilingual healthcare proposal</figcaption></figure><figure class="rev"><div class="stars">★★★★★</div><blockquote dir="ltr">“Karen was so kind and collaborative throughout the entire project. She offered strong insight and recommendations, and delivered on time with very short notice.”</blockquote><figcaption dir="ltr"><b>aneltorres123</b> · United States · Fiverr</figcaption></figure><figure class="rev"><div class="stars">★★★★★</div><blockquote dir="ltr">“Easy to work with. Responded fast. Good designs. Exactly the kind of freelancers we like to work with.”</blockquote><figcaption dir="ltr"><b>Rochan</b> · UAE · Freelancer · Senior PowerPoint template designer</figcaption></figure><figure class="rev"><div class="stars">★★★★★</div><blockquote dir="ltr">“Very good quality work done by Karen. She will make you feel comfortable that all is going to go smoothly and to your desired outcome.”</blockquote><figcaption dir="ltr"><b>Eziclip</b> · Australia · Freelancer</figcaption></figure><figure class="rev"><div class="stars">★★★★★</div><blockquote dir="ltr">“She was professional, reliable, and delivered high-quality work on time. I would be happy to work with her again.”</blockquote><figcaption dir="ltr"><b>samuelio</b> · Belgium · Fiverr</figcaption></figure><figure class="rev"><div class="stars">★★★★★</div><blockquote dir="ltr">“I highly recommend working with Karen! Excellent graphic artist.”</blockquote><figcaption dir="ltr"><b>Colleen</b> · United States · Freelancer · Educational presentations</figcaption></figure></div>
- <p class="more">Read all reviews on <a href="https://www.freelancer.com/u/Karenmilad2018" target="_blank" rel="noopener">Freelancer</a> · <a href="https://www.fiverr.com/s/K33Zk3l" target="_blank" rel="noopener">Fiverr</a></p>
+<style>
+.band{min-height:70vh;background:url(img/diverse_team.jpg) center/cover;position:relative;display:flex;align-items:flex-end}
+.band:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,13,16,.1) 30%,rgba(12,13,16,.92))} .band .wrap{position:relative;z-index:1;padding-bottom:60px}
+.revs{columns:3 300px;column-gap:18px;margin-top:40px}
+.rev{break-inside:avoid;background:#fff;border-radius:18px;padding:24px;margin-bottom:18px;box-shadow:0 10px 30px rgba(0,0,0,.05)}
+.stars{color:var(--acc);letter-spacing:2px;font-size:14px} .rev blockquote{font-size:16.5px;margin:10px 0 12px;text-align:left} .rev figcaption{font-size:13px;opacity:.65;text-align:left}
+.more{margin-top:18px;font-weight:600} .more a{text-decoration:underline;text-underline-offset:4px}
+</style>
+<div class="band"><div class="wrap"><h2>Decks for founders and teams in London, New York, Sydney and Riyadh.</h2></div></div>
+<section class="light" id="reviews" style="padding-top:80px"><div class="wrap">
+ <div class="k">Reviews</div><div class="revs"><figure class="rev"><div class="stars">★★★★★</div><blockquote dir="ltr">“Karen was so kind and collaborative throughout the entire project. She offered strong insight and recommendations, and delivered on time with very short notice.”</blockquote><figcaption dir="ltr"><b>aneltorres123</b> · United States · Fiverr</figcaption></figure><figure class="rev"><div class="stars">★★★★★</div><blockquote dir="ltr">“Great work in quick time.”</blockquote><figcaption dir="ltr"><b>Pat</b> · United States · Freelancer</figcaption></figure><figure class="rev"><div class="stars">★★★★★</div><blockquote dir="ltr">“Very good quality work done by Karen. She will make you feel comfortable that all is going to go smoothly and to your desired outcome.”</blockquote><figcaption dir="ltr"><b>Eziclip</b> · Australia · Freelancer</figcaption></figure><figure class="rev"><div class="stars">★★★★★</div><blockquote dir="ltr">“She was professional, reliable, and delivered high-quality work on time. I would be happy to work with her again.”</blockquote><figcaption dir="ltr"><b>samuelio</b> · Belgium · Fiverr</figcaption></figure><figure class="rev"><div class="stars">★★★★★</div><blockquote dir="ltr">“Easy to work with. Responded fast. Good designs. Exactly the kind of freelancers we like to work with.”</blockquote><figcaption dir="ltr"><b>Rochan</b> · UAE · Freelancer</figcaption></figure><figure class="rev"><div class="stars">★★★★★</div><blockquote dir="ltr">“Outstanding experience. The work exceeded expectations, and communication was excellent.”</blockquote><figcaption dir="ltr"><b>Pharmacy client</b> · Saudi Arabia · Freelancer</figcaption></figure></div>
+ <p class="more">All reviews on <a href="https://www.freelancer.com/u/Karenmilad2018" target="_blank" rel="noopener">Freelancer</a> · <a href="https://www.fiverr.com/s/K33Zk3l" target="_blank" rel="noopener">Fiverr</a> · <a href="https://www.linkedin.com/in/karenmilad/" target="_blank" rel="noopener">LinkedIn</a></p>
 </div></section>
 
+<style>
+.about{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(30px,5vw,70px);align-items:center} .about img{width:100%;border-radius:18px;display:block}
+.about ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:28px} .about li{border:1px solid var(--line);border-radius:12px;padding:13px 16px;font-weight:600;font-size:15px}
+@media(max-width:960px){.about{grid-template-columns:1fr}}
+</style>
 <section><div class="wrap about">
- <div><div class="k reveal">ABOUT</div><h2 class="reveal">Hi, I'm Karen.</h2><p class="lead reveal">Presentation and document designer with 10 years in quality management (ISO 9001, 22000, 17025) and an MBA. I write in Arabic and English, so your deck reads naturally in both. I do every project myself.</p><ul><li>10 years experience</li><li>MBA</li><li>Native Arabic, fluent English</li><li>NDA on request</li></ul></div>
- <img class="reveal" src="img/work/tpl_cover_en.jpg" alt="Master template sample">
+ <div><div class="k">About</div><h2>Hi, I'm Karen.</h2><p class="lead">Presentation designer with 10 years in quality management and an MBA. I used to work with investors, so I know what they look for in a deck. I design every project myself, in English or Arabic.</p><ul><li>10 years experience</li><li>MBA</li><li>Worked with investors</li><li>English & Arabic</li></ul></div>
+ <img src="img/work/prof_cover_en.jpg" alt="Company profile sample" loading="lazy">
 </div></section>
 
-<section id="contact" style="background:#11141B"><div class="wrap">
- <div class="k reveal">CONTACT</div><h2 class="reveal">Tell me what you need.</h2><p class="lead reveal">I reply within a few hours, 9:00 to 23:00 Cairo time (GMT+2).</p>
+<style>
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,60px);margin-top:44px}
+form{display:grid;gap:14px} label.f{font-size:14px;color:var(--sub);display:grid;gap:6px}
+input:not([type=checkbox]),textarea{font:inherit;font-size:16px;color:#fff;background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:12px;padding:14px 16px;outline:none;min-height:50px}
+input:focus,textarea:focus{border-color:var(--acc)} textarea{min-height:110px;resize:vertical}
+.fbtn{display:flex;gap:10px;flex-wrap:wrap;margin-top:4px}
+.ways{display:grid;gap:10px} .way{display:flex;gap:16px;align-items:center;border:1px solid var(--line);border-radius:16px;padding:14px 18px;transition:background .2s} .way:hover{background:rgba(255,255,255,.05)}
+.way b{display:block;font-size:16px} .way small{color:var(--sub);font-size:14px}
+.ic{width:42px;height:42px;border-radius:12px;background:rgba(255,255,255,.08);display:grid;place-items:center;flex:none} .ic svg{width:21px;height:21px}
+.time{margin-top:16px;font-size:14px;color:var(--sub)}
+footer{border-top:1px solid var(--line);padding:28px 0;font-size:14px;color:var(--sub)} footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.fab{position:fixed;bottom:20px;right:20px;z-index:30;width:56px;height:56px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.35)} .fab svg{width:28px;height:28px}
+@media(max-width:960px){.contact{grid-template-columns:1fr}}
+</style>
+<section id="contact" style="background:var(--ink2)"><div class="wrap">
+ <div class="k">Contact</div><h2>Tell me about your deck.</h2><p class="lead">I reply within a few hours. 9:00 to 23:00 Cairo time (GMT+2).</p>
  <div class="contact">
-  <form id="q" onsubmit="return false">
-   <label>Your name<input name="n" required></label>
-   <label>Company<input name="c"></label>
-   <label>What do you need?<textarea name="w" placeholder="e.g. 15-slide investor deck in English and Arabic" required></textarea></label>
-   <label>Deadline<input name="d" type="date"></label>
-   <div class="fbtn"><button class="btn bacc" data-via="wa">Send on WhatsApp</button><button class="btn b2" style="background:none;color:#fff" data-via="mail">Send by email</button></div>
+  <form id="q">
+   <label class="f">Your name<input name="n" required autocomplete="name"></label>
+   <label class="f">Company<input name="c" autocomplete="organization"></label>
+   <label class="f">What do you need?<textarea name="w" placeholder="e.g. 15-slide seed deck, investor meeting on the 20th" required></textarea></label>
+   <label class="f">Deadline<input name="d" type="date"></label>
+   <div class="fbtn"><button class="btn bacc" type="button" data-via="wa">Send on WhatsApp</button><button class="btn b2" type="button" data-via="mail">Send by email</button></div>
   </form>
-  <div><div class="ways"><a class="way" href="https://wa.me/201207082281?text=Hi%20Karen,%20I%20found%20you%20on%20karenmilad.com." target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3.9 2.5c.1.2 1.7 2.6 4.1 3.6 1.5.7 2.1.7 2.9.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.2-.3-.2-.5-.3z"/></svg></span><span><b>WhatsApp</b><small>Messages only</small></span></a><a class="way" href="mailto:karenmilad2018@gmail.com?subject=Quote%20request" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg></span><span><b>Email</b><small>karenmilad2018@gmail.com</small></span></a><a class="way" href="https://www.fiverr.com/s/K33Zk3l" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="currentColor"/><text x="12" y="16.5" font-size="12" font-weight="800" text-anchor="middle" fill="#0B0D12" font-family="Inter">fi</text></svg></span><span><b>Fiverr</b><small>Order with buyer protection</small></span></a><a class="way" href="https://www.freelancer.com/u/Karenmilad2018" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M14 3l-2 3 2 0zm-5 4l-6 0 4 3zm13 0h-9l-2.5 3.5L14 21z"/></svg></span><span><b>Freelancer</b><small>5.0 ★ · 15 reviews</small></span></a><a class="way" href="https://www.linkedin.com/in/karenmilad/" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M4.98 3.5A2.5 2.5 0 1 1 5 8.5a2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.3c0-1.3 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z"/></svg></span><span><b>LinkedIn</b><small>Connect with me</small></span></a></div><p class="time">My time now: <b id="tm"></b></p></div>
+  <div><div class="ways"><a class="way" href="https://wa.me/201207082281?text=Hi%20Karen,%20I%20found%20you%20on%20karenmilad.com." target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3.9 2.5c.1.2 1.7 2.6 4.1 3.6 1.5.7 2.1.7 2.9.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.2-.3-.2-.5-.3z"/></svg></span><span><b>WhatsApp</b><small>Messages only</small></span></a><a class="way" href="mailto:karenmilad2018@gmail.com?subject=Quote%20request" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg></span><span><b>Email</b><small>karenmilad2018@gmail.com</small></span></a><a class="way" href="https://www.linkedin.com/in/karenmilad/" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M4.98 3.5A2.5 2.5 0 1 1 5 8.5a2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.3c0-1.3 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z"/></svg></span><span><b>LinkedIn</b><small>Karen Milad</small></span></a><a class="way" href="https://www.fiverr.com/s/K33Zk3l" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="currentColor"/><text x="12" y="16.5" font-size="12" font-weight="800" text-anchor="middle" fill="#0C0D10" font-family="Inter">fi</text></svg></span><span><b>Fiverr</b><small>Order with buyer protection</small></span></a><a class="way" href="https://www.freelancer.com/u/Karenmilad2018" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M14 3l-2 3 2 0zm-5 4l-6 0 4 3zm13 0h-9l-2.5 3.5L14 21z"/></svg></span><span><b>Freelancer</b><small>5.0 ★ · 15 reviews</small></span></a></div><p class="time">My time now: <b id="tm"></b></p></div>
  </div>
 </div></section>
 </main>
-
 <footer><div class="wrap"><span>© 2026 Karen Milad · karenmilad.com</span><span><a href="https://www.linkedin.com/in/karenmilad/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.fiverr.com/s/K33Zk3l" target="_blank" rel="noopener">Fiverr</a> · <a href="https://www.freelancer.com/u/Karenmilad2018" target="_blank" rel="noopener">Freelancer</a> · <a href="ar/">عربي</a></span></div></footer>
 <a class="fab" href="https://wa.me/201207082281?text=Hi%20Karen,%20I%20found%20you%20on%20karenmilad.com." target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3.9 2.5c.1.2 1.7 2.6 4.1 3.6 1.5.7 2.1.7 2.9.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.2-.3-.2-.5-.3z"/></svg></a>
 
 <script>
-const hd=document.getElementById('hd');addEventListener('scroll',()=>hd.classList.toggle('solid',scrollY>40),{passive:true});
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
-document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{document.querySelectorAll('.tab,.grid').forEach(x=>x.classList.toggle('on',x.dataset.i===b.dataset.i))});
-const tm=document.getElementById('tm');const tick=()=>tm.textContent=new Date().toLocaleTimeString('en-GB',{timeZone:'Africa/Cairo',hour:'2-digit',minute:'2-digit'});tick();setInterval(tick,30000);
-document.querySelectorAll('#q button').forEach(b=>b.onclick=()=>{const f=document.getElementById('q');if(!f.reportValidity())return;
- const v=k=>f.elements[k].value.trim();const txt="Hi Karen, I found you on karenmilad.com."+'\n\n'+[v('n'),v('c'),v('w'),v('d')].filter(Boolean).join('\n');
+{
+const hd=document.getElementById('hd');addEventListener('scroll',()=>hd.classList.toggle('solid',scrollY>30),{passive:true});
+// hero player
+const imgs=[...document.querySelectorAll('#stage img')],pg=document.getElementById('pg');let k=0,t0=performance.now();const D=3200;
+const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function tick(n){const p=(n-t0)/D;pg.style.width=Math.min(p,1)*100+'%';if(p>=1){imgs[k].classList.remove('on');k=(k+1)%imgs.length;imgs[k].classList.add('on');t0=n}requestAnimationFrame(tick)}
+if(!rm)requestAnimationFrame(tick);
+// featured thumbs
+const big=document.getElementById('bigimg');document.querySelectorAll('.th').forEach(b=>b.onclick=()=>{document.querySelectorAll('.th').forEach(x=>x.classList.toggle('on',x===b));big.src=b.querySelector('img').src});
+// tabs
+document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>document.querySelectorAll('.tab,.grid').forEach(x=>x.classList.toggle('on',x.dataset.i===b.dataset.i)));
+// score
+const Q=["Your first slide says what you do in one line", "The problem has a number, not just words", "You show the product (screens or photos)", "Market size is split into TAM, SAM and SOM", "Traction is a chart, not a paragraph", "You say how you make money", "Competitors are on one clear slide", "Team slide has photos and one line of proof each", "The ask: amount, use of funds, runway", "12 to 15 slides, one idea per slide"],V=["Needs work", "Getting there", "Investor-ready"],MSG="Hi Karen, my pitch deck scored {s}/10 on your site. Can you help?";
+const boxes=[...document.querySelectorAll('.q input')],ring=document.getElementById('ring'),sc=document.getElementById('sc'),vd=document.getElementById('vd'),tip=document.getElementById('tip'),scb=document.getElementById('scbtn');
+function upd(){const s=boxes.filter(b=>b.checked).length,miss=boxes.findIndex(b=>!b.checked);ring.style.setProperty('--p',s*10);sc.textContent=s;vd.textContent=V[s<5?0:s<9?1:2];
+ tip.textContent=miss<0?'':'Fix first: '+Q[miss];scb.href='https://wa.me/201207082281?text='+encodeURIComponent(MSG.replace('{s}',s))}
+boxes.forEach(b=>b.onchange=upd);upd();
+// clock + form
+const tm=document.getElementById('tm');const ck=()=>tm.textContent=new Date().toLocaleTimeString('en-GB',{timeZone:'Africa/Cairo',hour:'2-digit',minute:'2-digit'});ck();setInterval(ck,30000);
+const fm=document.getElementById('q');fm.onsubmit=e=>e.preventDefault();
+document.querySelectorAll('#q button').forEach(b=>b.onclick=()=>{if(!fm.reportValidity())return;const v=n=>fm.elements[n].value.trim();
+ const txt="Hi Karen, I found you on karenmilad.com."+'\n\n'+[v('n'),v('c'),v('w'),v('d')].filter(Boolean).join('\n');
  location.href=b.dataset.via==='wa'?'https://wa.me/201207082281?text='+encodeURIComponent(txt):'mailto:karenmilad2018@gmail.com?subject='+encodeURIComponent('Quote request – '+(v('c')||v('n')))+'&body='+encodeURIComponent(txt)});
+}
 </script>
 </body></html>
