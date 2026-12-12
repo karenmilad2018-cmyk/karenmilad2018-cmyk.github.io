@@ -1,186 +1,154 @@
 <!doctype html>
 <html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Karen Milad · Presentation design for global companies</title><meta name="description" content="Board documents, corporate PowerPoint templates and investor presentations designed to consulting-firm standard. English and Arabic.">
+<title>Karen Milad · Presentation designer</title><meta name="description" content="Presentation designer for companies worldwide. Strategy decks, PowerPoint templates and investor presentations in English and Arabic.">
 <link rel="canonical" href="https://karenmilad.com/"><link rel="alternate" hreflang="en" href="https://karenmilad.com/"><link rel="alternate" hreflang="ar" href="https://karenmilad.com/ar/">
-<meta property="og:title" content="Karen Milad · Presentation design for global companies"><meta property="og:description" content="Board documents, corporate PowerPoint templates and investor presentations designed to consulting-firm standard. English and Arabic."><meta property="og:image" content="https://karenmilad.com/img/work/strat_04.jpg"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="img/mark-dark.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<meta property="og:title" content="Karen Milad · Presentation designer"><meta property="og:description" content="Presentation designer for companies worldwide. Strategy decks, PowerPoint templates and investor presentations in English and Arabic."><meta property="og:image" content="https://karenmilad.com/p/strategy/01.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FAFAF7"><link rel="icon" href="img/mark-dark.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/geist-600.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-:root{--ink:#0B1F33;--txt:#2B3440;--mut:#5E6773;--line:#E2E5E9;--bg:#FFFFFF;--soft:#F4F5F7;--blue:#2251FF;--serif:"Source Serif 4",Georgia,serif;--sans:"Inter Tight",system-ui,sans-serif}
-[dir=rtl]{--serif:"Noto Naskh Arabic","Source Serif 4",serif;--sans:"IBM Plex Sans Arabic","Inter Tight",sans-serif}
+@font-face{font-family:Geist;src:url(fonts/geist-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Geist;src:url(fonts/geist-500.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:Geist;src:url(fonts/geist-600.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Plex Arabic";src:url(fonts/plexar-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Plex Arabic";src:url(fonts/plexar-500.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Plex Arabic";src:url(fonts/plexar-600.woff2) format("woff2");font-weight:600;font-display:swap}
+:root{--bg:#FAFAF7;--ink:#141414;--mut:#6B6B66;--line:#E7E5E0;--soft:#F1F0EC;--acc:#3D5AFE;--f:Geist,system-ui,-apple-system,"Segoe UI",sans-serif}
+[dir=rtl]{--f:"Plex Arabic",Geist,system-ui,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{font-family:var(--sans);color:var(--txt);background:var(--bg);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
-img{display:block;max-width:100%;height:auto}
-a{color:inherit;text-decoration:none}
-.w{max-width:1240px;margin:0 auto;padding:0 40px}
-.skip{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.skip:focus{width:auto;height:auto;clip:auto;inset-inline-start:16px;top:16px;background:#fff;padding:8px 12px;z-index:99}
-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:saturate(1.4) blur(8px);border-bottom:1px solid transparent;transition:border-color .3s}
-header.sc{border-bottom-color:var(--line)}
-.hd{display:flex;align-items:center;justify-content:space-between;height:76px;gap:24px}
-.brand{display:flex;align-items:center;gap:12px;min-height:44px;font-weight:600;color:var(--ink);letter-spacing:.01em;font-size:17px}
-.mk{width:30px;height:30px}
-nav ul{display:flex;gap:34px;list-style:none}
-nav a{font-size:15px;color:var(--txt)}nav a:hover{color:var(--blue)}
-.hr{display:flex;align-items:center;gap:22px}
-.lang{font-size:14px;color:var(--mut)}.lang:hover{color:var(--ink)}
-.btn{display:inline-flex;align-items:center;gap:10px;height:46px;padding:0 22px;border-radius:2px;background:var(--ink);color:#fff;font-size:15px;font-weight:500;border:1px solid var(--ink);transition:background .2s,color .2s;cursor:pointer;font-family:inherit}
-.btn:hover{background:var(--blue);border-color:var(--blue)}
-.btn svg{width:18px;height:18px}[dir=rtl] .btn svg,[dir=rtl] .more svg{transform:scaleX(-1)}
-.btn.o{background:transparent;color:var(--ink)}.btn.o:hover{background:var(--ink);color:#fff}
-.eye{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);font-weight:600;margin-bottom:22px}
-[dir=rtl] .eye{letter-spacing:0;font-size:15px}
-h1,h2{font-family:var(--serif);font-weight:400;color:var(--ink);letter-spacing:-.015em}
-h1{font-size:clamp(40px,5.4vw,72px);line-height:1.05}
-h2{font-size:clamp(32px,3.6vw,48px);line-height:1.1}
-h1 em,h2 em{font-style:italic;color:var(--blue)}
-[dir=rtl] h1 em,[dir=rtl] h2 em{font-style:normal}
-[dir=rtl] h1,[dir=rtl] h2{line-height:1.35;letter-spacing:0}
-.hero{padding:88px 0 96px}
-.hg{display:grid;grid-template-columns:5fr 6fr;gap:64px;align-items:center}
-.lead{font-size:20px;color:var(--mut);max-width:30em;margin:28px 0 40px}
-.cta{display:flex;gap:14px;flex-wrap:wrap}
-.shot{box-shadow:0 30px 60px -30px rgba(11,31,51,.35),0 0 0 1px var(--line)}
-.cap{font-size:13px;color:var(--mut);margin-top:14px}
-.stats{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.sg{display:grid;grid-template-columns:repeat(4,1fr)}
-.st{padding:36px 28px 36px 0;border-inline-end:1px solid var(--line)}.st:last-child{border:0}
-.st+.st{padding-inline-start:28px}
-.st b{display:block;font-family:var(--serif);font-weight:400;font-size:44px;color:var(--ink);line-height:1}
-.st span{display:block;font-size:15px;color:var(--mut);margin-top:12px;max-width:16em}
-section{padding:120px 0}
-.sh{display:grid;grid-template-columns:6fr 5fr;gap:40px;margin-bottom:64px;align-items:end}
-.sh .eye{margin:0 0 14px}
-.note{font-size:14px;color:var(--mut);max-width:34em}
-.case{display:grid;grid-template-columns:7fr 4fr;gap:56px;padding:56px 0;border-top:1px solid var(--line)}
-.case:nth-child(even){grid-template-columns:4fr 7fr}.case:nth-child(even) .cm{order:2}
-.cm{display:grid;gap:14px}.cm .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.cm img{cursor:zoom-in;box-shadow:0 0 0 1px var(--line);transition:box-shadow .3s}
-.cm img:hover{box-shadow:0 0 0 1px var(--line),0 20px 40px -24px rgba(11,31,51,.4)}
-.ct .k{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);font-weight:600}
-[dir=rtl] .ct .k{letter-spacing:0;font-size:15px}
-.ct h3{font-family:var(--serif);font-weight:400;font-size:30px;line-height:1.2;color:var(--ink);margin:14px 0 18px}
-.ct p{color:var(--mut)}
-.tags{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 28px;list-style:none}
-.tags li{font-size:13px;border:1px solid var(--line);padding:5px 12px;border-radius:40px;color:var(--txt)}
-.more{display:inline-flex;align-items:center;gap:10px;min-height:44px;font-weight:600;color:var(--ink);border-bottom:1px solid var(--ink);padding-bottom:4px;background:none;border-top:0;border-left:0;border-right:0;cursor:pointer;font-family:inherit;font-size:15px}
-.more:hover{color:var(--blue);border-color:var(--blue)}.more svg{width:18px;height:18px}
-.soft{background:var(--soft)}
-.sv{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #D5D9DE}
-.sv div{padding:36px 36px 40px 0;border-bottom:1px solid #D5D9DE}
-.sv div:not(:nth-child(3n)){border-inline-end:1px solid #D5D9DE}
-.sv div:not(:nth-child(3n+1)){padding-inline-start:36px}
-[dir=rtl] .sv div{padding:36px 0 40px 36px}[dir=rtl] .sv div:not(:nth-child(3n+1)){padding-inline-start:36px;padding-inline-end:0}
-.sv i{font-style:normal;font-family:var(--serif);color:var(--blue);font-size:18px}
-.sv h3{font-size:20px;font-weight:600;color:var(--ink);margin:14px 0 10px;line-height:1.3}
-.sv p{font-size:16px;color:var(--mut)}
-.pr{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;counter-reset:s}
-.pr div{border-top:2px solid var(--ink);padding-top:22px}
-.pr b{font-family:var(--serif);font-weight:400;font-size:15px;color:var(--blue)}
-.pr h3{font-size:22px;font-weight:600;color:var(--ink);margin:8px 0 10px}
-.pr p{font-size:16px;color:var(--mut)}
-.terms{display:flex;flex-wrap:wrap;gap:12px 40px;margin-top:56px;padding-top:28px;border-top:1px solid var(--line);list-style:none}
-.terms li{display:flex;align-items:center;gap:10px;font-size:15px;color:var(--ink)}
-.terms li:before{content:"";width:7px;height:7px;background:var(--blue)}
-.ab{display:grid;grid-template-columns:4fr 7fr;gap:72px;align-items:start}
-.ab p:not(.eye){font-size:20px;line-height:1.6;color:var(--txt);margin-bottom:20px;font-family:var(--serif)}
-.cred{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);margin-top:36px;border:1px solid var(--line)}
-.cred div{background:#fff;padding:20px 22px;font-size:15px}.cred b{display:block;color:var(--ink);font-size:16px}
-.rv{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:56px}
-.rv figure{border-top:1px solid var(--line);padding-top:24px}
-.rv blockquote{quotes:none;font-family:var(--serif);font-size:20px;line-height:1.5;color:var(--ink)}
-.rv figcaption{font-size:14px;color:var(--mut);margin-top:16px}
-.rvm{font-size:14px;color:var(--mut);margin-top:28px}.rvm a{color:var(--ink);border-bottom:1px solid var(--line);display:inline-block;padding:12px 0}
-.dark{background:var(--ink);color:#C9D3DE}
-.dark h2{color:#fff}.dark .eye{color:#8FB0FF}
-.cg{display:grid;grid-template-columns:5fr 6fr;gap:72px}
-.cg>div>p{font-size:19px;margin-top:22px;max-width:26em}
-.ways{list-style:none;margin-top:40px;border-top:1px solid rgba(255,255,255,.14)}
-.ways a{display:flex;justify-content:space-between;gap:20px;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.14);color:#fff;font-size:16px}
-.ways a span{color:#93A3B5;font-size:15px;overflow-wrap:anywhere;text-align:end}.ways a:hover span{color:#fff}
-form{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-content:start}
-label{display:grid;gap:8px;font-size:14px;color:#AEBBC9}
-label.f{grid-column:1/-1}
-input,textarea{font:inherit;font-size:16px;color:#fff;background:transparent;border:0;border-bottom:1px solid rgba(255,255,255,.3);padding:10px 0;outline:0;border-radius:0}
-input:focus,textarea:focus{border-bottom-color:#8FB0FF}
-textarea{min-height:110px;resize:vertical}
-.fb{grid-column:1/-1;display:flex;gap:12px;flex-wrap:wrap;margin-top:12px}
-.dark .btn{background:#fff;color:var(--ink);border-color:#fff}.dark .btn:hover{background:var(--blue);color:#fff;border-color:var(--blue)}
-.dark .btn.o{background:transparent;color:#fff;border-color:rgba(255,255,255,.4)}.dark .btn.o:hover{border-color:#fff}
-footer{background:var(--ink);color:#7E8FA2;font-size:14px;border-top:1px solid rgba(255,255,255,.1)}
-.ft{display:flex;justify-content:space-between;gap:20px;padding:28px 0;flex-wrap:wrap}
-footer a:hover{color:#fff}
-.lb{position:fixed;inset:0;background:rgba(6,16,27,.94);z-index:100;display:none;flex-direction:column}
-.lb.on{display:flex}
-.lbt{display:flex;justify-content:space-between;align-items:center;padding:18px 28px;color:#C9D3DE;font-size:14px}
-.lbt button{background:none;border:1px solid rgba(255,255,255,.3);color:#fff;padding:8px 16px;font:inherit;cursor:pointer}
-.lbm{flex:1;display:flex;align-items:center;justify-content:center;padding:0 80px;min-height:0}
-.lbm img{max-height:100%;max-width:100%;box-shadow:0 30px 80px rgba(0,0,0,.5)}
-.lbn{position:absolute;top:50%;width:52px;height:52px;border:1px solid rgba(255,255,255,.3);background:rgba(0,0,0,.2);color:#fff;font-size:22px;cursor:pointer}
-.lbn.p{left:16px}.lbn.n{right:16px}
-.lbs{display:flex;gap:8px;overflow-x:auto;padding:16px 28px 22px;justify-content:center}
-.lbs img{height:56px;opacity:.45;cursor:pointer;border:1px solid transparent}.lbs img.on{opacity:1;border-color:#fff}
-.rv-in{opacity:0;transform:translateY(14px);transition:opacity .7s ease,transform .7s ease}
-.rv-in.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){.rv-in{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
-.mnav{display:none}
-@media(max-width:1020px){nav,.hr .lang{display:none}.mnav{display:block}
- .hg,.case,.case:nth-child(even),.sh,.ab,.cg{grid-template-columns:1fr;gap:36px}.case:nth-child(even) .cm{order:0}
- .sg{grid-template-columns:1fr 1fr}.st{border-inline-end:0!important;border-bottom:1px solid var(--line);padding-inline-start:0!important}
- .sv,.rv{grid-template-columns:1fr}.sv div{padding:28px 0!important;border-inline-end:0!important}
- .pr{grid-template-columns:1fr 1fr}section{padding:84px 0}.hero{padding:48px 0 64px}}
-@media(max-width:640px){.w{padding:0 22px}.hd{height:64px}.hr .btn{display:none}body{font-size:16px}
- .lead{font-size:18px}.pr,form,.cred{grid-template-columns:1fr}.st b{font-size:36px}.ct h3{font-size:26px}
- .lbm{padding:0 12px}.lbn{display:none}.ab p{font-size:18px}}
-.mnav summary{list-style:none;cursor:pointer;font-size:14px;border:1px solid var(--line);padding:8px 14px}
-.mnav summary::-webkit-details-marker{display:none}
-.mnav[open] ul{position:absolute;inset-inline:0;top:64px;background:#fff;border-bottom:1px solid var(--line);list-style:none;padding:8px 22px 18px}
-.mnav li a{display:block;padding:12px 0;border-bottom:1px solid var(--line);color:var(--ink)}
+body{font-family:var(--f);background:var(--bg);color:var(--ink);font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{display:block;max-width:100%;height:auto}a{color:inherit;text-decoration:none}button{font:inherit;color:inherit}
+.w{width:min(1200px,100% - 64px);margin:0 auto}
+h1,h2,h3{font-weight:600;letter-spacing:-.035em;line-height:1.04}
+[dir=rtl] h1,[dir=rtl] h2,[dir=rtl] h3{letter-spacing:0;line-height:1.3}
+.eye{font-size:15px;color:var(--mut);margin-bottom:22px;display:block}
+.mut{color:var(--mut)}
+header{position:sticky;top:0;z-index:40;background:rgba(250,250,247,.9);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid transparent;transition:border-color .3s}
+header.sc{border-color:var(--line)}
+.hd{height:72px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.nm{font-weight:600;font-size:17px;letter-spacing:-.01em;white-space:nowrap;display:flex;align-items:center;min-height:44px}
+.hn{display:flex;align-items:center;gap:6px}
+.hn a{padding:10px 14px;border-radius:30px;font-size:16px;color:var(--mut);min-height:44px;display:flex;align-items:center}
+.hn a:hover{color:var(--ink);background:var(--soft)}
+.hn .lng{border:1px solid var(--line);color:var(--ink);margin-inline-start:6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 26px;border-radius:40px;font-size:16px;font-weight:500;background:var(--ink);color:#fff;border:1px solid var(--ink);cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.btn:hover{background:#2c2c2c}
+.btn.o{background:transparent;color:var(--ink);border-color:#D4D2CC}.btn.o:hover{border-color:var(--ink)}
+/* hero */
+.hero{padding:clamp(56px,9vw,128px) 0 clamp(48px,6vw,80px);text-align:center}
+.hero h1{font-size:clamp(42px,6.4vw,88px);max-width:12em;margin:0 auto}
+.hero h1 span{color:var(--mut)}
+.hero p.sub{font-size:clamp(18px,1.7vw,21px);color:var(--mut);max-width:34em;margin:26px auto 36px}
+.hb{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.stage{position:relative;margin:clamp(56px,7vw,96px) auto 0;width:min(1000px,100%);aspect-ratio:16/8.2}
+.stage img{position:absolute;width:62%;border-radius:12px;box-shadow:0 30px 70px -30px rgba(20,20,20,.45),0 0 0 1px rgba(0,0,0,.04);cursor:pointer}
+.stage .a{left:0;top:12%;transform:rotate(-4deg);z-index:1}
+.stage .c{right:0;top:12%;transform:rotate(4deg);z-index:1}
+.stage .b{left:19%;top:0;z-index:2}
+/* sections */
+section{padding:clamp(80px,10vw,140px) 0}
+.sh{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:clamp(32px,4vw,52px)}
+.sh h2{font-size:clamp(34px,4.2vw,56px)}
+.sh p{color:var(--mut);max-width:24em}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,40px) clamp(20px,2.4vw,32px)}
+.card{display:block;text-align:start;background:none;border:0;cursor:pointer;width:100%}
+.card .im{border-radius:14px;overflow:hidden;background:var(--soft);aspect-ratio:16/9;box-shadow:0 0 0 1px rgba(0,0,0,.05)}
+.card .im img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.card:hover .im img{transform:scale(1.03)}
+.card .tx{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:16px 2px 0}
+.card h3{font-size:20px;letter-spacing:-.015em;line-height:1.3}
+[dir=rtl] .card h3{letter-spacing:0}
+.card .ct{font-size:15px;color:var(--mut);white-space:nowrap}
+.note{font-size:14px;color:var(--mut);margin-top:40px}
+.ab{background:var(--soft)}
+.abg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:start}
+.abg h2{font-size:clamp(32px,3.8vw,52px)}
+.abg p{font-size:clamp(18px,1.6vw,21px);color:#3B3B38}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-top:36px}
+.facts div{background:var(--bg);padding:20px 22px}.facts b{display:block;font-size:22px;font-weight:600;letter-spacing:-.02em}.facts span{font-size:15px;color:var(--mut)}
+[dir=rtl] .facts b{letter-spacing:0}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+.steps div{border-top:1px solid var(--ink);padding-top:22px}
+.steps i{font-style:normal;color:var(--mut);font-size:15px}
+.steps h3{font-size:22px;margin:10px 0 8px;letter-spacing:-.02em}
+.steps p{color:var(--mut);font-size:17px}
+.terms{margin-top:40px;font-size:17px}
+.rvs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+.rvs figure{background:#fff;border:1px solid var(--line);border-radius:16px;padding:28px}
+.rvs blockquote{font-size:19px;line-height:1.5;letter-spacing:-.01em}
+.rvs figcaption{margin-top:18px;font-size:15px;color:var(--mut)}
+.ct{text-align:center;padding-bottom:clamp(64px,8vw,110px)}
+.ct h2{font-size:clamp(38px,5.4vw,72px);max-width:12em;margin:0 auto}
+.ct>div>p{color:var(--mut);font-size:clamp(18px,1.6vw,21px);max-width:28em;margin:22px auto 34px}
+form{max-width:640px;margin:48px auto 0;display:grid;gap:12px;text-align:start}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+input,textarea{width:100%;min-width:0;font:inherit;font-size:17px;padding:15px 18px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);outline:0}
+input:focus,textarea:focus{border-color:var(--ink)}
+textarea{min-height:120px;resize:vertical}
+form .btn{justify-self:start}
+footer{border-top:1px solid var(--line)}
+.ft{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:26px 0;font-size:15px;color:var(--mut)}
+.ft nav{display:flex;gap:4px;flex-wrap:wrap}.ft a{padding:10px;min-height:44px;display:inline-flex;align-items:center}.ft a:hover{color:var(--ink)}
+/* project view (Behance-style) */
+.pv{position:fixed;inset:0;z-index:60;background:var(--bg);overflow-y:auto;display:none;-webkit-overflow-scrolling:touch}
+.pv.on{display:block}
+.pvb{position:sticky;top:0;z-index:2;background:rgba(250,250,247,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.pvb .w{height:64px;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.pvb b{font-weight:600;font-size:16px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.x{min-height:44px;padding:0 18px;border-radius:30px;border:1px solid var(--line);background:#fff;cursor:pointer;font-size:15px;flex:none}
+.pvh{padding:clamp(48px,6vw,88px) 0 clamp(32px,4vw,52px);max-width:820px}
+.pvh .eye{margin-bottom:14px}
+.pvh h2{font-size:clamp(36px,5vw,64px)}
+.pvh p{font-size:clamp(18px,1.6vw,21px);color:#3B3B38;margin-top:20px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px;list-style:none}
+.tags li{font-size:14px;padding:6px 14px;border-radius:30px;background:var(--soft);color:#3B3B38}
+.sl{display:grid;gap:clamp(12px,1.6vw,20px);padding-bottom:40px}
+.sl img{width:100%;border-radius:10px;box-shadow:0 0 0 1px rgba(0,0,0,.05);background:var(--soft)}
+.sl.pair{grid-template-columns:repeat(2,minmax(0,1fr))}
+.sl.grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:900px}
+.nx{display:flex;align-items:center;gap:24px;margin:40px 0 80px;padding:20px;border-radius:16px;background:var(--soft);width:100%;border:0;cursor:pointer;text-align:start}
+.nx img{width:min(260px,40%);border-radius:10px}.nx span{display:block;font-size:15px;color:var(--mut)}.nx b{font-size:clamp(22px,2.4vw,30px);font-weight:600;letter-spacing:-.02em;line-height:1.2}
+.fx{opacity:0;transform:translateY(14px);transition:opacity .8s ease,transform .8s ease}.fx.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.fx{opacity:1;transform:none;transition:none}.card .im img{transition:none}html{scroll-behavior:auto}}
+@media(max-width:900px){.abg{grid-template-columns:1fr}.steps,.rvs{grid-template-columns:1fr}.sh{flex-direction:column;align-items:flex-start;gap:12px}}
+@media(max-width:700px){.w{width:calc(100% - 40px)}.hn a:not(.lng){display:none}.grid{grid-template-columns:1fr}
+ .stage{aspect-ratio:16/9}.stage img{width:100%}.stage .a,.stage .c{display:none}.stage .b{left:0}
+ .sl.pair,.sl.grid{grid-template-columns:1fr}.two{grid-template-columns:1fr}.hb .btn,form .btn{width:100%}.facts{grid-template-columns:1fr 1fr}
+ .nx{flex-direction:column;align-items:flex-start}.nx img{width:100%}.card .tx{flex-direction:column;gap:2px}body{font-size:17px}}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Karen Milad", "url": "https://karenmilad.com/", "email": "karenmilad2018@gmail.com", "description": "Board documents, corporate PowerPoint templates and investor presentations designed to consulting-firm standard. English and Arabic.", "areaServed": ["Saudi Arabia", "United Arab Emirates", "Qatar", "Europe", "United States"], "sameAs": ["https://www.linkedin.com/in/karenmilad/", "https://www.fiverr.com/s/K33Zk3l", "https://www.freelancer.com/u/Karenmilad2018"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Karen Milad", "url": "https://karenmilad.com/", "email": "karenmilad2018@gmail.com", "description": "Presentation designer for companies worldwide. Strategy decks, PowerPoint templates and investor presentations in English and Arabic.", "sameAs": ["https://www.linkedin.com/in/karenmilad/", "https://www.fiverr.com/s/K33Zk3l", "https://www.freelancer.com/u/Karenmilad2018"]}</script>
 </head><body>
-<a class="skip" href="#contact">Request a proposal</a>
-<header id="hd"><div class="w hd"><a class="brand" href="#top"><svg class="mk" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 112 96"><rect x="36" y="6" width="68" height="52" rx="10" fill="#FF5A1F" transform="rotate(9 70 32)"/><rect x="8" y="26" width="76" height="56" rx="10" fill="#0C0D10"/><path d="M25 40v28M25 55l14-15M30 50l11 18" stroke="#FFFFFF" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M51 68V42l8.5 13L68 42v26" stroke="#FFFFFF" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>Karen Milad</a>
-<nav aria-label="Main"><ul><li><a href="#work">Work</a></li><li><a href="#services">Services</a></li><li><a href="#process">Approach</a></li><li><a href="#about">About</a></li></ul></nav>
-<div class="hr"><a class="lang" href="ar/" hreflang="ar">العربية</a><a class="btn" href="#contact">Request a proposal</a>
-<details class="mnav"><summary>Menu</summary><ul><li><a href="#work">Work</a></li><li><a href="#services">Services</a></li><li><a href="#process">Approach</a></li><li><a href="#about">About</a></li><li><a href="ar/">العربية</a></li><li><a href="#contact">Request a proposal</a></li></ul></details></div></div></header>
+<header id="hd"><div class="w hd"><a class="nm" href="#top">Karen Milad</a><nav class="hn" aria-label="Main"><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a><a class="lng" href="ar/" hreflang="ar">العربية</a></nav></div></header>
 <main id="top">
-<section class="hero"><div class="w hg"><div><p class="eye">Presentation design for global companies</p><h1>Presentations your board <em>reads to the end.</em></h1><p class="lead">Strategy documents, corporate templates and investor decks, designed to the standard of top consulting firms. In English and Arabic.</p>
-<div class="cta"><a class="btn" href="#contact">Request a proposal <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a><a class="btn o" href="#work">View selected work</a></div></div>
-<figure><img class="shot" src="img/work/strat_01.jpg" alt="Cover of a sample strategy document" width="1600" height="900" fetchpriority="high"><figcaption class="cap">Strategy document for a board meeting. Sample work; names and figures are illustrative.</figcaption></figure></div></section>
-<div class="stats"><div class="w sg"><div class="st rv-in"><b>10+</b><span>years in quality, strategy and investor work</span></div><div class="st rv-in"><b>5.0</b><span>average rating from clients in 9 countries</span></div><div class="st rv-in"><b>4</b><span>languages: English, Arabic, Spanish, German</span></div><div class="st rv-in"><b>24h</b><span>to a fixed-price proposal</span></div></div></div>
-<section id="work"><div class="w"><div class="sh"><div><p class="eye">Selected work</p><h2>Three samples. One standard.</h2></div><p class="note">Samples prepared for this portfolio. Company names, people and figures are fictional. Client files are confidential and never shown.</p></div><article class="case rv-in"><div class="cm"><img src="img/work/strat_04.jpg" alt="Strategy document slide" loading="lazy" width="1600" height="900" data-g="0" data-n="strat_04"><div class="two"><img src="img/work/strat_02.jpg" alt="Strategy document slide" loading="lazy" width="1600" height="900" data-g="0" data-n="strat_02"><img src="img/work/strat_09.jpg" alt="Strategy document slide" loading="lazy" width="1600" height="900" data-g="0" data-n="strat_09"></div></div>
-<div class="ct"><div class="k">01 · Strategy document</div><h3>A board document built like a top-tier consulting deck</h3><p>Action titles that carry the argument, numbered exhibits with sources, a section tracker and a clear ask. Eleven slides a board can read in ten minutes.</p><ul class="tags"><li>Board & strategy</li><li>Exhibits & charts</li><li>PowerPoint</li></ul><button class="more" data-g="0">View all slides (10) <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button></div></article><article class="case rv-in"><div class="cm"><img src="img/work/alt_01.jpg" alt="Corporate master template slide" loading="lazy" width="1600" height="900" data-g="1" data-n="alt_01"><div class="two"><img src="img/work/alt_09.jpg" alt="Corporate master template slide" loading="lazy" width="1600" height="900" data-g="1" data-n="alt_09"><img src="img/work/alt_11.jpg" alt="Corporate master template slide" loading="lazy" width="1600" height="900" data-g="1" data-n="alt_11"></div></div>
-<div class="ct"><div class="k">02 · Corporate master template</div><h3>One brand system, 23 layouts, every slide on brand</h3><p>Light, dark, brand and photo variants. Numbered dividers, bold statements, charts, tables and team pages, all built as real PowerPoint layouts your team can use without breaking.</p><ul class="tags"><li>Master slides</li><li>Brand system</li><li>PowerPoint</li></ul><button class="more" data-g="1">View all slides (15) <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button></div></article><article class="case rv-in"><div class="cm"><img src="img/work/kova_01.jpg" alt="Investor presentation slide" loading="lazy" width="1600" height="900" data-g="2" data-n="kova_01"><div class="two"><img src="img/work/kova_07.jpg" alt="Investor presentation slide" loading="lazy" width="1600" height="900" data-g="2" data-n="kova_07"><img src="img/work/kova_04.jpg" alt="Investor presentation slide" loading="lazy" width="1600" height="900" data-g="2" data-n="kova_04"></div></div>
-<div class="ct"><div class="k">03 · Investor presentation</div><h3>A funding deck that tells one story in eleven slides</h3><p>Problem, product, market, traction and the ask, each on one slide with one number to remember.</p><ul class="tags"><li>Investor relations</li><li>Fundraising</li><li>Morph motion</li></ul><button class="more" data-g="2">View all slides (9) <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button></div></article></div></section>
-<section id="services" class="soft"><div class="w"><div class="sh"><div><p class="eye">Services</p><h2>What I design for leadership teams</h2></div></div><div class="sv"><div class="rv-in"><i>01</i><h3>Board and strategy documents</h3><p>Action titles, exhibits and a clear recommendation. For boards, executive committees and steering meetings.</p></div><div class="rv-in"><i>02</i><h3>Corporate templates</h3><p>Master slides and brand systems in PowerPoint, so every team presents on brand without a designer.</p></div><div class="rv-in"><i>03</i><h3>Investor and sales presentations</h3><p>Funding rounds, investor days, company profiles and tenders that make one argument well.</p></div><div class="rv-in"><i>04</i><h3>Conference and keynote decks</h3><p>Stage-ready slides with large type, strong photography and calm motion.</p></div><div class="rv-in"><i>05</i><h3>Reports and forms</h3><p>Annual reports, policies and fillable PDF forms that match your brand.</p></div><div class="rv-in"><i>06</i><h3>Arabic and bilingual versions</h3><p>Right-to-left layouts built properly, not mirrored. Native Arabic typography.</p></div></div></div></section>
-<section id="process"><div class="w"><div class="sh"><div><p class="eye">Approach</p><h2>How an engagement runs</h2></div></div><div class="pr"><div class="rv-in"><b>01</b><h3>Brief</h3><p>A short call or message. You share the content, brand files and the meeting date.</p></div><div class="rv-in"><b>02</b><h3>Storyline</h3><p>I agree the storyline and slide titles with you before any design work starts.</p></div><div class="rv-in"><b>03</b><h3>Design</h3><p>First full draft, then two rounds of changes. Editable PowerPoint files throughout.</p></div><div class="rv-in"><b>04</b><h3>Handover</h3><p>Final files, fonts and a short guide so your team can keep using them.</p></div></div><ul class="terms"><li>Fixed price agreed before work starts</li><li>No upfront payment</li><li>NDA on request</li><li>PowerPoint, Keynote or Google Slides</li></ul></div></section>
-<section id="about" class="soft"><div class="w ab"><div><p class="eye">About</p><h2>Karen Milad</h2></div><div><p class="rv-in">I am a presentation designer with an MBA and ten years in quality management, ISO systems and investor work. That background is why my slides start with the argument, not the decoration.</p><p class="rv-in">I work with executives, consultants and founders across the Gulf, Europe, the United States and Australia, in English and Arabic.</p><div class="cred"><div><b><bdi>MBA</bdi></b><bdi>Business administration</bdi></div><div><b><bdi>ISO 9001 · 22000 · 17025</bdi></b><bdi>Quality systems</bdi></div><div><b><bdi>10+ years</bdi></b><bdi>Quality, risk and investor work</bdi></div><div><b><bdi>EN · AR · ES · DE</bdi></b><bdi>Presentation languages</bdi></div></div></div></div>
-<div class="w"><div class="rv"><figure class="rv-in" dir="ltr" lang="en"><blockquote>“Delivered the project ahead of time and conducted themselves to a very high professional standard.”</blockquote><figcaption>Craig · Australia</figcaption></figure><figure class="rv-in" dir="ltr" lang="en"><blockquote>“She offered strong insight and recommendations, and delivered on time with very short notice.”</blockquote><figcaption>aneltorres123 · United States</figcaption></figure><figure class="rv-in" dir="ltr" lang="en"><blockquote>“Professional, reliable, and delivered high-quality work on time. I would be happy to work with her again.”</blockquote><figcaption>samuelio · Belgium</figcaption></figure></div><p class="rvm">Verified reviews on <a href="https://www.freelancer.com/u/Karenmilad2018" target="_blank" rel="noopener">Freelancer</a> · <a href="https://www.fiverr.com/s/K33Zk3l" target="_blank" rel="noopener">Fiverr</a></p></div></section>
-<section id="contact" class="dark"><div class="w cg"><div><p class="eye">Contact</p><h2>Tell me about your next presentation.</h2><p>Send a few lines, a draft or your brand files. You will receive a fixed-price proposal within 24 hours.</p><ul class="ways"><li><a href="mailto:karenmilad2018@gmail.com?subject=Proposal%20request" target="_blank" rel="noopener">Email<span><bdi>karenmilad2018@gmail.com</bdi></span></a></li><li><a href="https://wa.me/201207082281?text=Hello%20Karen,%20I%20found%20you%20on%20karenmilad.com." target="_blank" rel="noopener">WhatsApp<span><bdi>Messages only</bdi></span></a></li><li><a href="https://www.linkedin.com/in/karenmilad/" target="_blank" rel="noopener">LinkedIn<span><bdi>Karen Milad</bdi></span></a></li><li><a href="https://www.fiverr.com/s/K33Zk3l" target="_blank" rel="noopener">Fiverr<span><bdi>Buyer protection</bdi></span></a></li><li><a href="https://www.freelancer.com/u/Karenmilad2018" target="_blank" rel="noopener">Freelancer<span><bdi>5.0 ★ · 15 reviews</bdi></span></a></li></ul></div>
-<form id="fm"><label>Name<input id="n" autocomplete="name" required></label><label>Company<input id="c" autocomplete="organization"></label>
-<label class="f">Work email<input id="e" type="email" autocomplete="email"></label><label class="f">What do you need?<textarea id="m" placeholder="e.g. 20-slide board document for a meeting on 14 May"></textarea></label>
-<div class="fb"><button class="btn" data-via="mail" type="submit">Send via email <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button><button class="btn o" data-via="wa" type="submit">Send via WhatsApp</button></div></form></div></section>
+<section class="hero"><div class="w"><span class="eye">Karen Milad · Presentation designer</span><h1>Clear slides for <span>important meetings.</span></h1><p class="sub">I design strategy decks, PowerPoint templates and investor presentations for companies worldwide, in English and Arabic.</p>
+<div class="hb"><a class="btn" href="#work">See my work</a><a class="btn o" href="#contact">Get in touch</a></div>
+<div class="stage" aria-hidden="true"><img class="a" src="p/altura/cover.jpg" alt="" data-p="altura"><img class="c" src="p/kova/cover.jpg" alt="" data-p="kova"><img class="b" src="p/strategy/cover.jpg" alt="" data-p="strategy" fetchpriority="high"></div></div></section>
+<section id="work" style="padding-top:clamp(48px,6vw,80px)"><div class="w"><div class="sh"><h2>Selected work</h2><p>Six projects. Open one to see every slide.</p></div><div class="grid"><button class="card fx" data-p="strategy" aria-label="Strategy document"><div class="im"><img src="p/strategy/cover.jpg" alt="" loading="lazy" width="960" height="540"></div><div class="tx"><h3>Strategy document</h3><span class="ct">Board presentation</span></div></button><button class="card fx" data-p="altura" aria-label="Altura master template"><div class="im"><img src="p/altura/cover.jpg" alt="" loading="lazy" width="960" height="540"></div><div class="tx"><h3>Altura master template</h3><span class="ct">Corporate template</span></div></button><button class="card fx" data-p="kova" aria-label="Kova investor deck"><div class="im"><img src="p/kova/cover.jpg" alt="" loading="lazy" width="960" height="540"></div><div class="tx"><h3>Kova investor deck</h3><span class="ct">Fundraising</span></div></button><button class="card fx" data-p="qareeb" aria-label="Qareeb, English and Arabic"><div class="im"><img src="p/qareeb/cover.jpg" alt="" loading="lazy" width="960" height="540"></div><div class="tx"><h3>Qareeb, English and Arabic</h3><span class="ct">Bilingual deck</span></div></button><button class="card fx" data-p="profile" aria-label="Meridian company profile"><div class="im"><img src="p/profile/cover.jpg" alt="" loading="lazy" width="960" height="540"></div><div class="tx"><h3>Meridian company profile</h3><span class="ct">Company profile</span></div></button><button class="card fx" data-p="forms" aria-label="Fillable PDF forms"><div class="im"><img src="p/forms/cover.jpg" alt="" loading="lazy" width="960" height="540"></div><div class="tx"><h3>Fillable PDF forms</h3><span class="ct">Documents</span></div></button></div><p class="note">Samples made for this portfolio. Names and numbers are fictional.</p></div></section>
+<section class="ab" id="about"><div class="w abg"><div><span class="eye">About me</span><h2>Ten years in quality and strategy. Now I design the slides.</h2></div><div><p>I worked in quality management and with investors before I started designing. So I start with what you need to say, then make it look right.</p><div class="facts"><div><b><bdi>MBA</bdi></b><span>Business administration</span></div><div><b><bdi>10 years</bdi></b><span>Quality, ISO and risk</span></div><div><b><bdi>4 languages</bdi></b><span>English, Arabic, Spanish, German</span></div><div><b><bdi>5.0 ★</bdi></b><span>Clients in 9 countries</span></div></div></div></div></section>
+<section><div class="w"><div class="sh"><h2>How we work</h2></div><div class="steps"><div class="fx"><i>01</i><h3>Send your content</h3><p>A draft, notes or an old deck. Plus your brand files and the date.</p></div><div class="fx"><i>02</i><h3>Agree the storyline</h3><p>We fix the order and the slide titles before any design.</p></div><div class="fx"><i>03</i><h3>Get the design</h3><p>A full draft, then two rounds of changes. Editable files.</p></div></div><p class="terms">Fixed price before we start. No upfront payment.</p></div></section>
+<section style="padding-top:0"><div class="w"><div class="sh"><h2>What clients say</h2></div><div class="rvs"><figure class="fx" dir="ltr" lang="en"><blockquote>“Delivered ahead of time and to a very high professional standard.”</blockquote><figcaption>Craig, Australia</figcaption></figure><figure class="fx" dir="ltr" lang="en"><blockquote>“Strong insight and recommendations, and on time with very short notice.”</blockquote><figcaption>Anel, United States</figcaption></figure><figure class="fx" dir="ltr" lang="en"><blockquote>“Professional, reliable, and high-quality work on time.”</blockquote><figcaption>Samuel, Belgium</figcaption></figure></div></div></section>
+<section class="ct" id="contact"><div class="w"><h2>Have a presentation coming up?</h2><p>Tell me what you need. I usually reply within a few hours with a fixed price.</p>
+<div class="hb"><a class="btn" href="mailto:karenmilad2018@gmail.com?subject=Presentation%20project">Email</a><a class="btn o" href="https://wa.me/201207082281?text=Hello%20Karen,%20I%20found%20you%20on%20karenmilad.com." target="_blank" rel="noopener">WhatsApp</a><a class="btn o" href="https://www.linkedin.com/in/karenmilad/" target="_blank" rel="noopener">LinkedIn</a></div>
+<form id="fm"><div class="two"><input id="n" placeholder="Name" aria-label="Name" autocomplete="name" required><input id="e" type="email" placeholder="Email" aria-label="Email" autocomplete="email"></div><textarea id="m" placeholder="What do you need?" aria-label="What do you need?" required></textarea><button class="btn" type="submit">Send</button></form></div></section>
 </main>
-<footer><div class="w ft"><span>© 2026 Karen Milad · Presentation design</span><span><a href="https://www.linkedin.com/in/karenmilad/" target="_blank" rel="noopener">LinkedIn</a> · <a href="mailto:karenmilad2018@gmail.com">karenmilad2018@gmail.com</a></span></div></footer>
-<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Slides"><div class="lbt"><span id="lbc"></span><button id="lbx">Close</button></div>
-<div class="lbm"><img id="lbi" alt=""></div><button class="lbn p" id="lbp" aria-label="Previous">‹</button><button class="lbn n" id="lbn" aria-label="Next">›</button><div class="lbs" id="lbs"></div></div>
+<footer><div class="w ft"><span>© 2026 Karen Milad</span><nav><a href="mailto:karenmilad2018@gmail.com">karenmilad2018@gmail.com</a><a href="https://www.linkedin.com/in/karenmilad/" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.fiverr.com/s/K33Zk3l" target="_blank" rel="noopener">Fiverr</a><a href="https://www.freelancer.com/u/Karenmilad2018" target="_blank" rel="noopener">Freelancer</a><a href="ar/">العربية</a></nav></div></footer>
+<div class="pv" id="pv" role="dialog" aria-modal="true" aria-labelledby="pvt"><div class="pvb"><div class="w"><b id="pvbt"></b><button class="x" id="x">Close</button></div></div><div class="w" id="pvc"></div></div>
 <script>
-const G=[["strat_01", "strat_02", "strat_03", "strat_04", "strat_05", "strat_06", "strat_08", "strat_09", "strat_10", "strat_11"], ["alt_01", "alt_02", "alt_03", "alt_04", "alt_06", "alt_08", "alt_09", "alt_11", "alt_12", "alt_13", "alt_14", "alt_16", "alt_17", "alt_18", "alt_19"], ["kova_01", "kova_03", "kova_04", "kova_05", "kova_06", "kova_07", "kova_08", "kova_09", "kova_10"]],P="img/work/";let g=0,i=0;const lb=document.getElementById('lb'),li=document.getElementById('lbi'),ls=document.getElementById('lbs'),lc=document.getElementById('lbc');
-function show(){li.src=P+G[g][i]+'.jpg';lc.textContent=(i+1)+' / '+G[g].length;[...ls.children].forEach((e,k)=>e.classList.toggle('on',k===i))}
-function open_(gg,n){g=gg;i=Math.max(0,G[g].indexOf(n));ls.innerHTML=G[g].map(x=>'<img src="'+P+x+'.jpg" alt="">').join('');[...ls.children].forEach((e,k)=>e.onclick=()=>{i=k;show()});lb.classList.add('on');document.body.style.overflow='hidden';show()}
-function close_(){lb.classList.remove('on');document.body.style.overflow=''}
-document.querySelectorAll('.cm img').forEach(e=>e.onclick=()=>open_(+e.dataset.g,e.dataset.n));
-document.querySelectorAll('.more').forEach(e=>e.onclick=()=>open_(+e.dataset.g,''));
-const nx=d=>{i=(i+d+G[g].length)%G[g].length;show()};
-lbn.onclick=()=>nx(1);lbp.onclick=()=>nx(-1);lbx.onclick=close_;lb.onclick=e=>{if(e.target===lb||e.target.classList.contains('lbm'))close_()};
-addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')close_();if(e.key==='ArrowRight')nx(1);if(e.key==='ArrowLeft')nx(-1)});
+const D={"strategy": {"u": "slides", "n": 11, "lay": "one", "t": "Strategy document", "c": "Board presentation", "p": "An 11-slide board document in a consulting style. Every title states the point, every chart has a source, and the last slide lists the decisions needed.", "tags": ["Board & strategy", "PowerPoint", "English"]}, "altura": {"u": "slides", "n": 22, "lay": "one", "t": "Altura master template", "c": "Corporate template", "p": "A full PowerPoint template system: 23 layouts in light, dark, brand and photo versions, with dividers, charts, tables and team pages your team can reuse.", "tags": ["Master slides", "Brand system", "PowerPoint"]}, "kova": {"u": "slides", "n": 11, "lay": "one", "t": "Kova investor deck", "c": "Fundraising", "p": "A seed-round deck for a fintech startup. One idea per slide: the problem, the product, the market, traction and the ask.", "tags": ["Investor deck", "PowerPoint", "English"]}, "qareeb": {"u": "slides", "n": 24, "lay": "pair", "t": "Qareeb, English and Arabic", "c": "Bilingual deck", "p": "The same investor deck in English and Arabic. The Arabic version is rebuilt right to left with Arabic type and numbers, not mirrored.", "tags": ["Bilingual", "Right to left", "PowerPoint"]}, "profile": {"u": "slides", "n": 11, "lay": "one", "t": "Meridian company profile", "c": "Company profile", "p": "An 11-slide profile for an advisory firm: who they are, how they work, results and team. Dark, photo-led and easy to send.", "tags": ["Company profile", "PowerPoint", "English"]}, "forms": {"u": "pages", "n": 8, "lay": "grid", "t": "Fillable PDF forms", "c": "Documents", "p": "An invoice, a project brief and a leave request in English and Arabic. The fields fill in on screen and the totals add up by themselves.", "tags": ["PDF forms", "Auto totals", "English & Arabic"]}},O=Object.keys(D),B="",L={"next": "Next project", "slides": "slides"};
+const pv=document.getElementById('pv'),pc=document.getElementById('pvc'),bt=document.getElementById('pvbt');let last=null;
+function esc(s){return s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c])}
+function openP(id,push){const d=D[id];if(!d)return;const nx=O[(O.indexOf(id)+1)%O.length],dn=D[nx];let im='';
+for(let i=1;i<=d.n;i++)im+='<img src="'+B+'p/'+id+'/'+String(i).padStart(2,'0')+'.jpg" alt="'+esc(d.t)+' '+i+'" loading="'+(i<3?'eager':'lazy')+'">';
+pc.innerHTML='<div class="pvh"><span class="eye">'+esc(d.c)+' · '+d.n+' '+d.u+'</span><h2 id="pvt">'+esc(d.t)+'</h2><p>'+esc(d.p)+'</p><ul class="tags">'+d.tags.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul></div><div class="sl '+d.lay+'">'+im+'</div><button class="nx" data-n="'+nx+'"><img src="'+B+'p/'+nx+'/cover.jpg" alt=""><div><span>'+L.next+'</span><b>'+esc(dn.t)+'</b></div></button>';
+bt.textContent=d.t;pv.classList.add('on');pv.scrollTop=0;document.body.style.overflow='hidden';
+pc.querySelector('.nx').onclick=()=>openP(nx,true);if(push)history.pushState({p:id},'','#'+id);document.getElementById('x').focus({preventScroll:true})}
+function closeP(back){pv.classList.remove('on');document.body.style.overflow='';if(back&&location.hash)history.pushState('', '', location.pathname);if(last)last.focus({preventScroll:true})}
+document.querySelectorAll('[data-p]').forEach(e=>e.addEventListener('click',()=>{last=e;openP(e.dataset.p,true)}));
+document.getElementById('x').onclick=()=>closeP(true);
+addEventListener('keydown',e=>{if(e.key==='Escape'&&pv.classList.contains('on'))closeP(true)});
+addEventListener('popstate',()=>{const h=location.hash.slice(1);if(D[h])openP(h,false);else if(pv.classList.contains('on'))closeP(false)});
+if(D[location.hash.slice(1)])openP(location.hash.slice(1),false);
 const hd=document.getElementById('hd');addEventListener('scroll',()=>hd.classList.toggle('sc',scrollY>8),{passive:true});
-const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{rootMargin:'0px 0px -8% 0px'});
-document.querySelectorAll('.rv-in').forEach(e=>io.observe(e));
-let via='mail';document.querySelectorAll('#fm button').forEach(b=>b.onclick=()=>via=b.dataset.via);
-document.getElementById('fm').onsubmit=e=>{e.preventDefault();const v=id=>document.getElementById(id).value.trim();
-const txt=[v('n'),v('c'),v('e'),'',v('m')].filter((x,k)=>x||k===3).join('\n');
-location.href=via==='wa'?'https://wa.me/201207082281?text='+encodeURIComponent(txt):'mailto:karenmilad2018@gmail.com?subject='+encodeURIComponent('Proposal request – '+(v('c')||v('n')))+'&body='+encodeURIComponent(txt)};
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{rootMargin:'0px 0px -5% 0px'});document.querySelectorAll('.fx').forEach(e=>io.observe(e));
+document.getElementById('fm').onsubmit=e=>{e.preventDefault();const v=id=>document.getElementById(id).value.trim();location.href='mailto:karenmilad2018@gmail.com?subject='+encodeURIComponent('Presentation project – '+v('n'))+'&body='+encodeURIComponent(v('m')+'\n\n'+v('n')+(v('e')?'\n'+v('e'):''))};
 </script></body></html>
