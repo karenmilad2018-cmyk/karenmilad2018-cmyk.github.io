@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://karenmilad.com/</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://karenmilad.com/ar/</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://karenmilad.com/services/</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://karenmilad.com/about/</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://karenmilad.com/profile/</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://karenmilad.com/guide/</loc><lastmod>2026-12-20</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://karenmilad.com/</loc><lastmod>2026-12-25</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://karenmilad.com/"/><xhtml:link rel="alternate" hreflang="ar" href="https://karenmilad.com/ar/"/></url>
+  <url><loc>https://karenmilad.com/ar/</loc><lastmod>2026-12-25</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://karenmilad.com/"/><xhtml:link rel="alternate" hreflang="ar" href="https://karenmilad.com/ar/"/></url>
+  <url><loc>https://karenmilad.com/company-profile-design/</loc><lastmod>2026-12-25</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://karenmilad.com/company-profile-design/"/><xhtml:link rel="alternate" hreflang="ar" href="https://karenmilad.com/ar/company-profile-design/"/></url>
+  <url><loc>https://karenmilad.com/ar/company-profile-design/</loc><lastmod>2026-12-25</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://karenmilad.com/company-profile-design/"/><xhtml:link rel="alternate" hreflang="ar" href="https://karenmilad.com/ar/company-profile-design/"/></url>
+  <url><loc>https://karenmilad.com/arabic-presentation-design/</loc><lastmod>2026-12-25</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://karenmilad.com/arabic-presentation-design/"/><xhtml:link rel="alternate" hreflang="ar" href="https://karenmilad.com/ar/presentation-design/"/></url>
+  <url><loc>https://karenmilad.com/ar/presentation-design/</loc><lastmod>2026-12-25</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://karenmilad.com/arabic-presentation-design/"/><xhtml:link rel="alternate" hreflang="ar" href="https://karenmilad.com/ar/presentation-design/"/></url>
 </urlset>
